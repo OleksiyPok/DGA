@@ -1,7 +1,7 @@
 // Constants and the default settings (config/config.json).
 
 // Shown on the main screen (change it with every change of the app)
-export const APP_VERSION = "0.1.1";
+export const APP_VERSION = "1.1.1";
 
 // Key of the saved settings in localStorage
 export const STORAGE_KEY = "DGA-settings";
@@ -10,7 +10,8 @@ export const STORAGE_KEY = "DGA-settings";
 export const HISTORY_KEY = "DGA-history";
 
 // Dictionary: Woordenlijst Nederlandse Taal (© Nederlandse Taalunie), the same request as in DGV
-export const LOOKUP_URL = "https://woordenlijst.org/MolexServe/lexicon/find_wordform";
+export const LOOKUP_URL =
+  "https://woordenlijst.org/MolexServe/lexicon/find_wordform";
 export const LOOKUP_TIMEOUT_MS = 15000;
 
 // Folder of the help pages
