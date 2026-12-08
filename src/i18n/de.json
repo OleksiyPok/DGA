@@ -50,7 +50,7 @@
     "rulesDiminutive": "Verkleinerungsformen",
     "rulesEndings": "Endungen",
     "rulesGePrefix": "Anfang ge- ohne Endung",
-    "rulesPlaces": "Namen von Ländern, Städten und Sprachen",
+    "rulesPlaces": "Namen von Ländern und Städten",
     "rulesPeople": "Personen",
     "rulesCompound": "Zusammengesetztes Wort: der letzte Teil entscheidet",
     "rulesDefault": "Keine Regel: die meisten Substantive sind de",
@@ -60,12 +60,16 @@
     "rulesDirections": "Himmelsrichtungen",
     "rulesLanguages": "Sprachen und die meisten Sportarten",
     "rulesEndE": "Wörter auf -e: meist de",
-    "rulesBeings": "Personen und Tiere nach ihrem Geschlecht",
+    "rulesBeings": "Personen meist nach ihrem Geschlecht",
     "rulesBoth": "Manche Wörter haben beide, die Bedeutung kann wechseln",
     "rulesPlural": "Plural: immer de",
     "showHistoryLabel": "Verlauf anzeigen",
     "showRulesLabel": "Regeln anzeigen",
-    "reasonPlural": "„{plural}“ ist der Plural von „{word}“; der Plural hat immer de"
+    "reasonPlural": "„{plural}“ ist der Plural von „{word}“; der Plural hat immer de",
+    "rulesAbstract": "Abstrakta auf -te, -de",
+    "rulesDays": "Wochentage, Monate, Jahreszeiten",
+    "rulesTrees": "Bäume und Blumen",
+    "rulesExceptions": "Es gibt Ausnahmen"
   },
   "languages": {
     "en": "Englisch",

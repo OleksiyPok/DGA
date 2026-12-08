@@ -50,7 +50,7 @@
     "rulesDiminutive": "Küçültmeler",
     "rulesEndings": "Sonekler",
     "rulesGePrefix": "Sonek olmadan ge- başlangıcı",
-    "rulesPlaces": "Ülke, şehir ve dil adları",
+    "rulesPlaces": "Ülke ve şehir adları",
     "rulesPeople": "Kişiler",
     "rulesCompound": "Birleşik kelime: son parça belirler",
     "rulesDefault": "Kural yok: isimlerin çoğu de alır",
@@ -60,12 +60,16 @@
     "rulesDirections": "Yönler",
     "rulesLanguages": "Diller ve çoğu spor",
     "rulesEndE": "-e ile biten kelimeler: genellikle de",
-    "rulesBeings": "Kişiler ve hayvanlar cinsiyetine göre",
+    "rulesBeings": "Kişiler çoğunlukla cinsiyetine göre",
     "rulesBoth": "Bazı kelimeler ikisini de alır, anlam değişebilir",
     "rulesPlural": "Çoğul: her zaman de",
     "showHistoryLabel": "Geçmişi göster",
     "showRulesLabel": "Kuralları göster",
-    "reasonPlural": "“{plural}”, “{word}” sözcüğünün çoğuludur; çoğul her zaman de alır"
+    "reasonPlural": "“{plural}”, “{word}” sözcüğünün çoğuludur; çoğul her zaman de alır",
+    "rulesAbstract": "-te, -de ile biten soyut isimler",
+    "rulesDays": "Günler, aylar, mevsimler",
+    "rulesTrees": "Ağaçlar ve çiçekler",
+    "rulesExceptions": "İstisnalar vardır"
   },
   "languages": {
     "en": "İngilizce",

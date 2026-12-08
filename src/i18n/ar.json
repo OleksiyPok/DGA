@@ -50,7 +50,7 @@
     "rulesDiminutive": "التصغير",
     "rulesEndings": "النهايات",
     "rulesGePrefix": "بداية ge- بلا نهاية",
-    "rulesPlaces": "أسماء الدول والمدن واللغات",
+    "rulesPlaces": "أسماء الدول والمدن",
     "rulesPeople": "الأشخاص",
     "rulesCompound": "كلمة مركبة: الجزء الأخير هو الحاسم",
     "rulesDefault": "لا قاعدة: معظم الأسماء de",
@@ -60,12 +60,16 @@
     "rulesDirections": "الجهات الأصلية",
     "rulesLanguages": "اللغات ومعظم الرياضات",
     "rulesEndE": "الكلمات المنتهية بـ -e: غالبًا de",
-    "rulesBeings": "الأشخاص والحيوانات حسب الجنس",
+    "rulesBeings": "الأشخاص غالبًا حسب الجنس",
     "rulesBoth": "بعض الكلمات تأخذ الاثنتين وقد يتغير المعنى",
     "rulesPlural": "الجمع: دائمًا de",
     "showHistoryLabel": "إظهار السجل",
     "showRulesLabel": "إظهار القواعد",
-    "reasonPlural": "«{plural}» جمع «{word}»؛ الجمع يأخذ دائمًا de"
+    "reasonPlural": "«{plural}» جمع «{word}»؛ الجمع يأخذ دائمًا de",
+    "rulesAbstract": "الأسماء المجردة المنتهية بـ -te و-de",
+    "rulesDays": "الأيام والأشهر والفصول",
+    "rulesTrees": "الأشجار والزهور",
+    "rulesExceptions": "توجد استثناءات"
   },
   "languages": {
     "en": "الإنجليزية",

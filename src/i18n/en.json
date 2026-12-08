@@ -50,7 +50,7 @@
     "rulesDiminutive": "Diminutives",
     "rulesEndings": "Endings",
     "rulesGePrefix": "Beginning ge- without an ending",
-    "rulesPlaces": "Names of countries, cities and languages",
+    "rulesPlaces": "Names of countries and cities",
     "rulesPeople": "People",
     "rulesCompound": "Compound word: the last part decides",
     "rulesDefault": "No rule: most nouns are de",
@@ -60,12 +60,16 @@
     "rulesDirections": "Compass directions",
     "rulesLanguages": "Languages and most sports",
     "rulesEndE": "Words ending in -e: usually de",
-    "rulesBeings": "People and animals follow their sex",
+    "rulesBeings": "Persons mostly follow their sex",
     "rulesBoth": "Some words take both, the meaning may change",
     "rulesPlural": "Plural: always de",
     "showHistoryLabel": "Show history",
     "showRulesLabel": "Show rules",
-    "reasonPlural": "“{plural}” is the plural of “{word}”; the plural always takes de"
+    "reasonPlural": "“{plural}” is the plural of “{word}”; the plural always takes de",
+    "rulesAbstract": "Abstract nouns in -te, -de",
+    "rulesDays": "Days, months, seasons",
+    "rulesTrees": "Trees and flowers",
+    "rulesExceptions": "Exceptions exist"
   },
   "languages": {
     "en": "English",

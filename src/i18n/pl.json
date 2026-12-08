@@ -50,7 +50,7 @@
     "rulesDiminutive": "Zdrobnienia",
     "rulesEndings": "Końcówki",
     "rulesGePrefix": "Początek ge- bez końcówki",
-    "rulesPlaces": "Nazwy krajów, miast i języków",
+    "rulesPlaces": "Nazwy krajów i miast",
     "rulesPeople": "Osoby",
     "rulesCompound": "Wyraz złożony: decyduje ostatnia część",
     "rulesDefault": "Brak reguły: większość rzeczowników to de",
@@ -60,12 +60,16 @@
     "rulesDirections": "Strony świata",
     "rulesLanguages": "Języki i większość dyscyplin sportu",
     "rulesEndE": "Wyrazy na -e: zwykle de",
-    "rulesBeings": "Osoby i zwierzęta według płci",
+    "rulesBeings": "Osoby zwykle według płci",
     "rulesBoth": "Niektóre wyrazy mają oba, znaczenie może się zmieniać",
     "rulesPlural": "Liczba mnoga: zawsze de",
     "showHistoryLabel": "Pokaż historię",
     "showRulesLabel": "Pokaż reguły",
-    "reasonPlural": "„{plural}” to liczba mnoga od „{word}”; liczba mnoga zawsze ma de"
+    "reasonPlural": "„{plural}” to liczba mnoga od „{word}”; liczba mnoga zawsze ma de",
+    "rulesAbstract": "Rzeczowniki abstrakcyjne na -te, -de",
+    "rulesDays": "Dni tygodnia, miesiące, pory roku",
+    "rulesTrees": "Drzewa i kwiaty",
+    "rulesExceptions": "Są wyjątki"
   },
   "languages": {
     "en": "Angielski",

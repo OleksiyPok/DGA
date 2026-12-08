@@ -50,7 +50,7 @@
     "rulesDiminutive": "Zdrobněliny",
     "rulesEndings": "Koncovky",
     "rulesGePrefix": "Začátek ge- bez koncovky",
-    "rulesPlaces": "Názvy zemí, měst a jazyků",
+    "rulesPlaces": "Názvy zemí a měst",
     "rulesPeople": "Osoby",
     "rulesCompound": "Složenina: rozhoduje poslední část",
     "rulesDefault": "Bez pravidla: většina podstatných jmen je de",
@@ -60,12 +60,16 @@
     "rulesDirections": "Světové strany",
     "rulesLanguages": "Jazyky a většina sportů",
     "rulesEndE": "Slova na -e: obvykle de",
-    "rulesBeings": "Osoby a zvířata podle pohlaví",
+    "rulesBeings": "Osoby většinou podle pohlaví",
     "rulesBoth": "Některá slova mají oba, význam se může měnit",
     "rulesPlural": "Množné číslo: vždy de",
     "showHistoryLabel": "Zobrazit historii",
     "showRulesLabel": "Zobrazit pravidla",
-    "reasonPlural": "„{plural}“ je množné číslo od „{word}“; množné číslo má vždy de"
+    "reasonPlural": "„{plural}“ je množné číslo od „{word}“; množné číslo má vždy de",
+    "rulesAbstract": "Abstraktní slova na -te, -de",
+    "rulesDays": "Dny, měsíce, roční období",
+    "rulesTrees": "Stromy a květiny",
+    "rulesExceptions": "Existují výjimky"
   },
   "languages": {
     "en": "Angličtina",

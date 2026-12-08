@@ -50,7 +50,7 @@
     "rulesDiminutive": "Diminutivi",
     "rulesEndings": "Terminazioni",
     "rulesGePrefix": "Inizio ge- senza terminazione",
-    "rulesPlaces": "Nomi di paesi, città e lingue",
+    "rulesPlaces": "Nomi di paesi e città",
     "rulesPeople": "Persone",
     "rulesCompound": "Parola composta: decide l’ultima parte",
     "rulesDefault": "Nessuna regola: la maggior parte dei sostantivi è de",
@@ -60,12 +60,16 @@
     "rulesDirections": "Punti cardinali",
     "rulesLanguages": "Lingue e la maggior parte degli sport",
     "rulesEndE": "Parole in -e: di solito de",
-    "rulesBeings": "Persone e animali secondo il sesso",
+    "rulesBeings": "Le persone seguono per lo più il sesso",
     "rulesBoth": "Alcune parole prendono entrambi, il significato può cambiare",
     "rulesPlural": "Plurale: sempre de",
     "showHistoryLabel": "Mostra cronologia",
     "showRulesLabel": "Mostra regole",
-    "reasonPlural": "«{plural}» è il plurale di «{word}»; il plurale vuole sempre de"
+    "reasonPlural": "«{plural}» è il plurale di «{word}»; il plurale vuole sempre de",
+    "rulesAbstract": "Nomi astratti in -te, -de",
+    "rulesDays": "Giorni, mesi, stagioni",
+    "rulesTrees": "Alberi e fiori",
+    "rulesExceptions": "Esistono eccezioni"
   },
   "languages": {
     "en": "Inglese",

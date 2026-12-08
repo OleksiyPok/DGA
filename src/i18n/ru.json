@@ -50,7 +50,7 @@
     "rulesDiminutive": "Уменьшительные",
     "rulesEndings": "Окончания",
     "rulesGePrefix": "Начало ge- без окончания",
-    "rulesPlaces": "Названия стран, городов и языков",
+    "rulesPlaces": "Названия стран и городов",
     "rulesPeople": "Люди",
     "rulesCompound": "Сложное слово: решает последняя часть",
     "rulesDefault": "Правила нет: большинство существительных — de",
@@ -60,12 +60,16 @@
     "rulesDirections": "Стороны света",
     "rulesLanguages": "Языки и большинство видов спорта",
     "rulesEndE": "Слова на -e: обычно de",
-    "rulesBeings": "Люди и животные — по полу",
+    "rulesBeings": "Люди чаще всего — по полу",
     "rulesBoth": "У некоторых слов оба артикля, значение может меняться",
     "rulesPlural": "Множественное число: всегда de",
     "showHistoryLabel": "Показывать историю",
     "showRulesLabel": "Показывать правила",
-    "reasonPlural": "«{plural}» — множественное число от «{word}»; во множественном числе всегда de"
+    "reasonPlural": "«{plural}» — множественное число от «{word}»; во множественном числе всегда de",
+    "rulesAbstract": "Отвлечённые слова на -te, -de",
+    "rulesDays": "Дни недели, месяцы, времена года",
+    "rulesTrees": "Деревья и цветы",
+    "rulesExceptions": "Бывают исключения"
   },
   "languages": {
     "en": "Английский",

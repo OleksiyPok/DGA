@@ -50,7 +50,7 @@
     "rulesDiminutive": "Зменшувальні",
     "rulesEndings": "Закінчення",
     "rulesGePrefix": "Початок ge- без закінчення",
-    "rulesPlaces": "Назви країн, міст і мов",
+    "rulesPlaces": "Назви країн і міст",
     "rulesPeople": "Люди",
     "rulesCompound": "Складне слово: вирішує остання частина",
     "rulesDefault": "Правила немає: більшість іменників — de",
@@ -60,12 +60,16 @@
     "rulesDirections": "Сторони світу",
     "rulesLanguages": "Мови та більшість видів спорту",
     "rulesEndE": "Слова на -e: зазвичай de",
-    "rulesBeings": "Люди й тварини — за статтю",
+    "rulesBeings": "Люди здебільшого — за статтю",
     "rulesBoth": "У деяких слів обидва артиклі, значення може змінюватися",
     "rulesPlural": "Множина: завжди de",
     "showHistoryLabel": "Показувати історію",
     "showRulesLabel": "Показувати правила",
-    "reasonPlural": "«{plural}» — множина від «{word}»; у множині завжди de"
+    "reasonPlural": "«{plural}» — множина від «{word}»; у множині завжди de",
+    "rulesAbstract": "Абстрактні слова на -te, -de",
+    "rulesDays": "Дні тижня, місяці, пори року",
+    "rulesTrees": "Дерева й квіти",
+    "rulesExceptions": "Бувають винятки"
   },
   "languages": {
     "en": "Англійська",
