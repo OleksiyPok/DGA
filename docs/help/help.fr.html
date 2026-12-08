@@ -1,0 +1,64 @@
+<div class="help-content" lang="fr" dir="ltr">
+  <section class="help-section" id="help-about">
+    <h2>Objet du programme</h2>
+    <p>Dutch Grammar: Articles indique quel article prend un nom néerlandais : de ou het. Saisissez un nom, et le programme affiche l’article, comment il a été trouvé et le degré de certitude de la réponse.</p>
+  </section>
+
+  <section class="help-section" id="help-main">
+    <h2>Écran principal</h2>
+    <figure class="help-shot" data-shot="main-overview">
+      <img src="docs/help/img/main-overview.png" alt="Écran principal avec une réponse" loading="lazy" />
+      <figcaption>Écran principal avec une réponse</figcaption>
+    </figure>
+    <ol class="help-legend">
+      <li value="1"><b>Menu</b> (⋮) : une courte liste avec Information (cette fenêtre), Réglages et À propos (version, auteur et source des données).</li>
+      <li value="2"><b>Information</b> <span class="help-framed"><svg class="help-ico" aria-hidden="true"><use href="#i-info" /></svg></span> : ouvre cette fenêtre. Elle explique chaque élément numéroté de l’écran ; la langue du texte se choisit en haut.</li>
+      <li value="3"><b>Réglages</b> <span class="help-framed"><svg class="help-ico" aria-hidden="true"><use href="#i-gear" /></svg></span> : ouvre les réglages : la vérification en ligne, la taille de l’historique, la langue du programme et les couleurs.</li>
+      <li value="4"><b>Mode</b> <svg class="help-ico" aria-hidden="true"><use href="#i-mode-normal" /></svg> : change le mode de couleurs de l’écran. Chaque appui donne le suivant : Contraste (vif et net, pour la lumière du jour), Normal, Soir et Nuit (doux, pour l’obscurité).</li>
+      <li value="5"><b>Champ du mot</b> : l’endroit pour le nom recherché. Saisissez-le au singulier, avec ou sans «de» ou «het» devant. Entrée lance la vérification.</li>
+      <li value="6"><b>Effacer</b> <svg class="help-ico" aria-hidden="true"><use href="#i-clear" /></svg> : vide le champ et la réponse.</li>
+      <li value="7"><b>Vérifier</b> : lance la vérification, comme Entrée.</li>
+      <li value="8"><b>Article</b> : de ou het. Le cadre l’indique aussi : trait plein pour de, trait pointillé pour het. Si le mot prend les deux articles, «de / het» s’affiche.</li>
+      <li value="9"><b>Bloc de réponse</b> : le mot, la raison de la réponse et son degré de certitude (voir «Comment lire la réponse»).</li>
+      <li value="10"><b>Mots récents</b> : les mots vérifiés récemment, avec leurs articles. Appuyez sur un mot pour le vérifier de nouveau.</li>
+      <li value="11"><b>Effacer l’historique</b> <svg class="help-ico" aria-hidden="true"><use href="#i-clear" /></svg> : supprime tous les mots récents.</li>
+    </ol>
+  </section>
+
+  <section class="help-section" id="help-result">
+    <h2>Comment lire la réponse</h2>
+    <figure class="help-shot" data-shot="result">
+      <img src="docs/help/img/result.png" alt="Les parties d’une réponse" loading="lazy" />
+      <figcaption>Les parties d’une réponse</figcaption>
+    </figure>
+    <ol class="help-legend">
+      <li value="1"><b>Article</b> : de ou het. Pour un mot qui prend les deux : «de / het».</li>
+      <li value="2"><b>Mot</b> : le mot vérifié, en minuscules et sans «de» ni «het» devant.</li>
+      <li value="3"><b>Raison</b> : comment la réponse a été trouvée. «Trouvé sur Woordenlijst.org» : tiré du dictionnaire de l’Union de la langue néerlandaise. «Le mot figure dans le dictionnaire de l’application» : tiré du petit dictionnaire intégré au programme. «Diminutif», «Mot composé», «Terminaison…», «Début…» : déduit par une règle d’après la forme du mot. «Aucune règle trouvée» : une estimation, car la plupart des noms néerlandais sont de.</li>
+      <li value="4"><b>Remarque</b> : pour un mot à deux articles, le sens de chacun (par exemple, de bal est une balle, het bal est un bal dansant).</li>
+      <li value="5"><b>Certitude</b> : Sûr (vert) est une réponse d’un dictionnaire, Probable (orange) vient d’une règle, Estimation (rouge) est le dernier recours. Tant que la réponse de Woordenlijst.org est attendue, «Vérification en ligne…» s’affiche à côté, et la première réponse peut encore changer.</li>
+    </ol>
+  </section>
+
+  <section class="help-section" id="help-settings">
+    <h2>Réglages</h2>
+    <p>Ouvrez les réglages avec le bouton <span class="help-framed"><svg class="help-ico" aria-hidden="true"><use href="#i-gear" /></svg></span> ou depuis le menu. Un changement s’applique tout de suite.</p>
+    <figure class="help-shot" data-shot="settings">
+      <img src="docs/help/img/settings.png" alt="Réglages" loading="lazy" />
+      <figcaption>Réglages</figcaption>
+    </figure>
+    <ol class="help-legend">
+      <li value="1"><b>Vérification en ligne</b> : «Activée» interroge Woordenlijst.org pour chaque mot (une connexion internet est nécessaire). «Désactivée» n’utilise que le dictionnaire et les règles intégrés ; les réponses sont moins sûres.</li>
+      <li value="2"><b>Taille de l’historique</b> : combien de mots récents sont conservés : 5, 10, 20 ou 30.</li>
+      <li value="3"><b>Interface</b> : la langue du programme : boutons, indications et messages. Elle ne change pas les mots néerlandais.</li>
+      <li value="4"><b>Thème</b> : la palette de couleurs du programme. Choisissez celle qui vous plaît.</li>
+      <li value="5"><b>Mode</b> : Contraste, Normal, Soir ou Nuit. Il fonctionne avec le bouton de mode de l’écran principal : changez-le à un endroit et l’autre suit.</li>
+      <li value="6"><b>Réinitialiser</b> <svg class="help-ico" aria-hidden="true"><use href="#i-reset" /></svg> : remet tous les réglages à leurs valeurs d’origine.</li>
+    </ol>
+  </section>
+
+  <section class="help-section" id="help-data">
+    <h2>Données</h2>
+    <p class="help-note">Les articles viennent de la Woordenlijst Nederlandse Taal (woordenlijst.org), © Nederlandse Taalunie. La vérification en ligne nécessite internet ; sans connexion, le programme utilise son propre petit dictionnaire et ses règles.</p>
+  </section>
+</div>

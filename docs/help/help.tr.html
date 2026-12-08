@@ -1,0 +1,64 @@
+<div class="help-content" lang="tr" dir="ltr">
+  <section class="help-section" id="help-about">
+    <h2>Programın amacı</h2>
+    <p>Dutch Grammar: Articles, bir Felemenkçe ismin hangi artikeli aldığını gösterir: de mi het mi. Bir isim girin; program artikeli, nasıl bulunduğunu ve cevabın ne kadar kesin olduğunu gösterir.</p>
+  </section>
+
+  <section class="help-section" id="help-main">
+    <h2>Ana ekran</h2>
+    <figure class="help-shot" data-shot="main-overview">
+      <img src="docs/help/img/main-overview.png" alt="Cevaplı ana ekran" loading="lazy" />
+      <figcaption>Cevaplı ana ekran</figcaption>
+    </figure>
+    <ol class="help-legend">
+      <li value="1"><b>Menü</b> (⋮): kısa bir liste: Bilgi (bu pencere), Ayarlar ve Hakkında (sürüm, yazar ve verinin kaynağı).</li>
+      <li value="2"><b>Bilgi</b> <span class="help-framed"><svg class="help-ico" aria-hidden="true"><use href="#i-info" /></svg></span>: bu pencereyi açar. Ekrandaki numaralı her öğeyi açıklar; metnin dili üstten seçilir.</li>
+      <li value="3"><b>Ayarlar</b> <span class="help-framed"><svg class="help-ico" aria-hidden="true"><use href="#i-gear" /></svg></span>: ayarları açar: çevrimiçi kontrol, geçmişin uzunluğu, programın dili ve renkler.</li>
+      <li value="4"><b>Mod</b> <svg class="help-ico" aria-hidden="true"><use href="#i-mode-normal" /></svg>: ekranın renk modunu değiştirir. Her basış bir sonrakini verir: Kontrast (parlak ve net, gün ışığı için), Normal, Akşam ve Gece (yumuşak, karanlık için).</li>
+      <li value="5"><b>Kelime alanı</b>: aradığınız isim için yer. Tekil olarak, önünde «de» veya «het» olsun ya da olmasın yazın. Enter kontrolü başlatır.</li>
+      <li value="6"><b>Temizle</b> <svg class="help-ico" aria-hidden="true"><use href="#i-clear" /></svg>: alanı ve cevabı boşaltır.</li>
+      <li value="7"><b>Kontrol et</b>: kontrolü başlatır, Enter ile aynıdır.</li>
+      <li value="8"><b>Artikel</b>: de veya het. Çerçeve de gösterir: de için düz çizgi, het için kesik çizgi. Kelime ikisini de alıyorsa «de / het» görünür.</li>
+      <li value="9"><b>Cevap bloğu</b>: kelime, cevabın nedeni ve kesinliği (bkz. «Cevap nasıl okunur»).</li>
+      <li value="10"><b>Son kelimeler</b>: yakın zamanda kontrol ettiğiniz kelimeler ve artikelleri. Tekrar kontrol etmek için bir kelimeye dokunun.</li>
+      <li value="11"><b>Geçmişi temizle</b> <svg class="help-ico" aria-hidden="true"><use href="#i-clear" /></svg>: tüm son kelimeleri siler.</li>
+    </ol>
+  </section>
+
+  <section class="help-section" id="help-result">
+    <h2>Cevap nasıl okunur</h2>
+    <figure class="help-shot" data-shot="result">
+      <img src="docs/help/img/result.png" alt="Bir cevabın parçaları" loading="lazy" />
+      <figcaption>Bir cevabın parçaları</figcaption>
+    </figure>
+    <ol class="help-legend">
+      <li value="1"><b>Artikel</b>: de veya het. İkisini de alan kelime için «de / het».</li>
+      <li value="2"><b>Kelime</b>: kontrol edilen kelime, küçük harflerle ve önünde «de» veya «het» olmadan.</li>
+      <li value="3"><b>Neden</b>: cevabın nasıl bulunduğu. «Woordenlijst.org’da bulundu»: Felemenkçe Dil Birliği sözlüğünden alındı. «Kelime uygulamanın sözlüğünde var»: programa gömülü küçük sözlükten alındı. «Küçültme eki», «Birleşik kelime», «Son ek…», «Başlangıç…»: kelimenin biçiminden bir kuralla çıkarıldı. «Kural bulunamadı»: bir tahmin, çünkü Felemenkçe isimlerin çoğu de alır.</li>
+      <li value="4"><b>Not</b>: iki artikeli de alan kelimede her birinin anlamı (örneğin de bal top, het bal bir baldır).</li>
+      <li value="5"><b>Kesinlik</b>: Kesin (yeşil) sözlükten gelen cevaptır, Muhtemel (turuncu) bir kuraldan gelir, Tahmin (kırmızı) son çaredir. Woordenlijst.org’un cevabı beklenirken yanında «Çevrimiçi kontrol ediliyor…» görünür ve ilk cevap hâlâ değişebilir.</li>
+    </ol>
+  </section>
+
+  <section class="help-section" id="help-settings">
+    <h2>Ayarlar</h2>
+    <p>Ayarları <span class="help-framed"><svg class="help-ico" aria-hidden="true"><use href="#i-gear" /></svg></span> düğmesiyle veya menüden açın. Değişiklik hemen uygulanır.</p>
+    <figure class="help-shot" data-shot="settings">
+      <img src="docs/help/img/settings.png" alt="Ayarlar" loading="lazy" />
+      <figcaption>Ayarlar</figcaption>
+    </figure>
+    <ol class="help-legend">
+      <li value="1"><b>Çevrimiçi kontrol</b>: «Açık» her kelimeyi Woordenlijst.org’a sorar (internet gerekir). «Kapalı» yalnızca programdaki sözlüğü ve kuralları kullanır, bu yüzden cevaplar daha az kesindir.</li>
+      <li value="2"><b>Geçmiş uzunluğu</b>: kaç son kelimenin saklanacağı: 5, 10, 20 veya 30.</li>
+      <li value="3"><b>Arayüz</b>: programın dili: düğmeler, ipuçları ve iletiler. Felemenkçe kelimeleri değiştirmez.</li>
+      <li value="4"><b>Tema</b>: programın renk paleti. Bakması hoş olanı seçin.</li>
+      <li value="5"><b>Mod</b>: Kontrast, Normal, Akşam veya Gece. Ana ekrandaki mod düğmesiyle birlikte çalışır: birinde değiştirin, diğeri onu izler.</li>
+      <li value="6"><b>Varsayılanlara dön</b> <svg class="help-ico" aria-hidden="true"><use href="#i-reset" /></svg>: tüm ayarları özgün değerlerine döndürür.</li>
+    </ol>
+  </section>
+
+  <section class="help-section" id="help-data">
+    <h2>Veri</h2>
+    <p class="help-note">Artikeller Woordenlijst Nederlandse Taal’dan (woordenlijst.org), © Nederlandse Taalunie. Çevrimiçi kontrol internet gerektirir; internet yoksa program kendi küçük sözlüğünü ve kurallarını kullanır.</p>
+  </section>
+</div>

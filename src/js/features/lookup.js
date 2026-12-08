@@ -48,7 +48,7 @@ export function createLookup({ bus, store, articles, woordenlijst }) {
 
     const online = await woordenlijst.lookup(offline.word);
     if (id !== requestId) return; // a newer word has been sent
-    const result = online ? { ...offline, article: online.article, source: "woordenlijst", confidence: "high", detail: {} } : offline;
+    const result = online ? { ...offline, article: online.article, source: "woordenlijst", confidence: "high", detail: offline.source === "dictionary" ? offline.detail : {} } : offline;
     bus.emit(EventTypes.WORD_RESULT, { result, pending: false });
     remember(result);
   }

@@ -1,0 +1,64 @@
+<div class="help-content" lang="ru" dir="ltr">
+  <section class="help-section" id="help-about">
+    <h2>Назначение программы</h2>
+    <p>Dutch Grammar: Articles подсказывает, какой артикль у голландского существительного: de или het. Введите существительное, и программа покажет артикль, как он был найден и насколько ответ надёжен.</p>
+  </section>
+
+  <section class="help-section" id="help-main">
+    <h2>Главный экран</h2>
+    <figure class="help-shot" data-shot="main-overview">
+      <img src="docs/help/img/main-overview.png" alt="Главный экран с ответом" loading="lazy" />
+      <figcaption>Главный экран с ответом</figcaption>
+    </figure>
+    <ol class="help-legend">
+      <li value="1"><b>Меню</b> (⋮): короткий список: Информация (это окно), Настройки и О программе (версия, автор и источник данных).</li>
+      <li value="2"><b>Информация</b> <span class="help-framed"><svg class="help-ico" aria-hidden="true"><use href="#i-info" /></svg></span>: открывает это окно. Оно объясняет каждый пронумерованный элемент экрана; язык текста можно выбрать вверху.</li>
+      <li value="3"><b>Настройки</b> <span class="help-framed"><svg class="help-ico" aria-hidden="true"><use href="#i-gear" /></svg></span>: открывает настройки: онлайн-проверку, длину истории, язык программы и цвета.</li>
+      <li value="4"><b>Режим</b> <svg class="help-ico" aria-hidden="true"><use href="#i-mode-normal" /></svg>: переключает цветовой режим экрана. Каждое нажатие даёт следующий: Контраст (яркий и чёткий, для дневного света), Обычный, Вечерний и Ночной (мягкий, для темноты).</li>
+      <li value="5"><b>Поле слова</b>: место для искомого существительного. Вводите его в единственном числе, с «de» или «het» впереди или без них. Enter запускает проверку.</li>
+      <li value="6"><b>Очистить</b> <svg class="help-ico" aria-hidden="true"><use href="#i-clear" /></svg>: очищает поле и ответ.</li>
+      <li value="7"><b>Проверить</b>: запускает проверку, так же как Enter.</li>
+      <li value="8"><b>Артикль</b>: de или het. Его показывает и рамка: сплошная линия для de, пунктирная для het. Если у слова оба артикля, показывается «de / het».</li>
+      <li value="9"><b>Блок ответа</b>: слово, причина ответа и его надёжность (см. «Как читать ответ»).</li>
+      <li value="10"><b>Недавние слова</b>: слова, которые вы недавно проверяли, с их артиклями. Нажмите на слово, чтобы проверить его снова.</li>
+      <li value="11"><b>Очистить историю</b> <svg class="help-ico" aria-hidden="true"><use href="#i-clear" /></svg>: удаляет все недавние слова.</li>
+    </ol>
+  </section>
+
+  <section class="help-section" id="help-result">
+    <h2>Как читать ответ</h2>
+    <figure class="help-shot" data-shot="result">
+      <img src="docs/help/img/result.png" alt="Части ответа" loading="lazy" />
+      <figcaption>Части ответа</figcaption>
+    </figure>
+    <ol class="help-legend">
+      <li value="1"><b>Артикль</b>: de или het. Для слова с двумя артиклями — «de / het».</li>
+      <li value="2"><b>Слово</b>: проверенное слово, строчными буквами и без «de» или «het» впереди.</li>
+      <li value="3"><b>Причина</b>: как найден ответ. «Найдено на Woordenlijst.org»: взято из словаря Союза нидерландского языка. «Слово есть в словаре приложения»: взято из небольшого словаря, встроенного в программу. «Уменьшительная форма», «Сложное слово», «Окончание…», «Начало…»: определено по правилу из формы слова. «Правило не найдено»: догадка, потому что большинство голландских существительных — de.</li>
+      <li value="4"><b>Примечание</b>: для слова с двумя артиклями — значение каждого (например, de bal — мяч, het bal — бал).</li>
+      <li value="5"><b>Надёжность</b>: «Точно» (зелёный) — ответ из словаря, «Вероятно» (оранжевый) — по правилу, «Догадка» (красный) — крайний случай. Пока ждём ответ Woordenlijst.org, рядом показано «Проверка онлайн…», и первый ответ ещё может измениться.</li>
+    </ol>
+  </section>
+
+  <section class="help-section" id="help-settings">
+    <h2>Настройки</h2>
+    <p>Откройте настройки кнопкой <span class="help-framed"><svg class="help-ico" aria-hidden="true"><use href="#i-gear" /></svg></span> или из меню. Изменение применяется сразу.</p>
+    <figure class="help-shot" data-shot="settings">
+      <img src="docs/help/img/settings.png" alt="Настройки" loading="lazy" />
+      <figcaption>Настройки</figcaption>
+    </figure>
+    <ol class="help-legend">
+      <li value="1"><b>Проверка онлайн</b>: «Вкл.» — спрашивать Woordenlijst.org о каждом слове (нужен интернет). «Выкл.» — использовать только словарь и правила, встроенные в программу; ответы менее надёжны.</li>
+      <li value="2"><b>Длина истории</b>: сколько недавних слов хранится: 5, 10, 20 или 30.</li>
+      <li value="3"><b>Интерфейс</b>: язык программы: кнопки, подсказки и сообщения. Голландские слова он не меняет.</li>
+      <li value="4"><b>Тема</b>: цветовая палитра программы. Выберите ту, на которую приятно смотреть.</li>
+      <li value="5"><b>Режим</b>: Контраст, Обычный, Вечерний или Ночной. Работает вместе с кнопкой режима на главном экране: измените в одном месте, и другое последует за ним.</li>
+      <li value="6"><b>Сбросить настройки</b> <svg class="help-ico" aria-hidden="true"><use href="#i-reset" /></svg>: возвращает все настройки к исходным значениям.</li>
+    </ol>
+  </section>
+
+  <section class="help-section" id="help-data">
+    <h2>Данные</h2>
+    <p class="help-note">Артикли берутся из Woordenlijst Nederlandse Taal (woordenlijst.org), © Nederlandse Taalunie. Онлайн-проверке нужен интернет; без него программа использует собственный небольшой словарь и правила.</p>
+  </section>
+</div>
