@@ -64,7 +64,8 @@
     "rulesBoth": "بعض الكلمات تأخذ الاثنتين وقد يتغير المعنى",
     "rulesPlural": "الجمع: دائمًا de",
     "showHistoryLabel": "إظهار السجل",
-    "showRulesLabel": "إظهار القواعد"
+    "showRulesLabel": "إظهار القواعد",
+    "reasonPlural": "«{plural}» جمع «{word}»؛ الجمع يأخذ دائمًا de"
   },
   "languages": {
     "en": "الإنجليزية",

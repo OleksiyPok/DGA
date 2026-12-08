@@ -64,7 +64,8 @@
     "rulesBoth": "Bazı kelimeler ikisini de alır, anlam değişebilir",
     "rulesPlural": "Çoğul: her zaman de",
     "showHistoryLabel": "Geçmişi göster",
-    "showRulesLabel": "Kuralları göster"
+    "showRulesLabel": "Kuralları göster",
+    "reasonPlural": "“{plural}”, “{word}” sözcüğünün çoğuludur; çoğul her zaman de alır"
   },
   "languages": {
     "en": "İngilizce",

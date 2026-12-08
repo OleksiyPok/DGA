@@ -64,7 +64,8 @@
     "rulesBoth": "У деяких слів обидва артиклі, значення може змінюватися",
     "rulesPlural": "Множина: завжди de",
     "showHistoryLabel": "Показувати історію",
-    "showRulesLabel": "Показувати правила"
+    "showRulesLabel": "Показувати правила",
+    "reasonPlural": "«{plural}» — множина від «{word}»; у множині завжди de"
   },
   "languages": {
     "en": "Англійська",

@@ -64,7 +64,8 @@
     "rulesBoth": "Některá slova mají oba, význam se může měnit",
     "rulesPlural": "Množné číslo: vždy de",
     "showHistoryLabel": "Zobrazit historii",
-    "showRulesLabel": "Zobrazit pravidla"
+    "showRulesLabel": "Zobrazit pravidla",
+    "reasonPlural": "„{plural}“ je množné číslo od „{word}“; množné číslo má vždy de"
   },
   "languages": {
     "en": "Angličtina",

@@ -64,7 +64,8 @@
     "rulesBoth": "Niektóre wyrazy mają oba, znaczenie może się zmieniać",
     "rulesPlural": "Liczba mnoga: zawsze de",
     "showHistoryLabel": "Pokaż historię",
-    "showRulesLabel": "Pokaż reguły"
+    "showRulesLabel": "Pokaż reguły",
+    "reasonPlural": "„{plural}” to liczba mnoga od „{word}”; liczba mnoga zawsze ma de"
   },
   "languages": {
     "en": "Angielski",

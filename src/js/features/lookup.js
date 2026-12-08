@@ -46,8 +46,25 @@ export function createLookup({ bus, store, articles, woordenlijst }) {
     bus.emit(EventTypes.WORD_RESULT, { result: offline, pending: useOnline });
     if (!useOnline) return remember(offline);
 
-    const online = await woordenlijst.lookup(offline.word);
+    let online = await woordenlijst.lookup(offline.word);
     if (id !== requestId) return; // a newer word has been sent
+    // Woordenlijst lists rare senses too ("boek" is also "de boek"): a word of the dictionary with one article keeps it
+    if (online?.article === "both" && !online.form && offline.source === "dictionary" && offline.article !== "both") online = { article: offline.article, hint: "" };
+    if (online?.form) {
+      // A form of another noun (a plural): the answer is about the noun itself
+      const result = {
+        ...offline,
+        word: online.lemma,
+        article: online.article,
+        source: "woordenlijst",
+        confidence: "high",
+        detail: { plural: offline.word, lemmas: online.lemmas },
+        rule: null,
+      };
+      bus.emit(EventTypes.WORD_RESULT, { result, pending: false });
+      remember(result);
+      return;
+    }
     const ruleBased = ["diminutive", "compound", "suffix", "prefix"].includes(offline.source) && offline.article === online?.article;
     const result = online
       ? {

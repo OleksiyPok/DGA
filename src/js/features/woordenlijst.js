@@ -43,7 +43,7 @@ export function parseAnswer(xml, query) {
     const article = articleOfGender(details.gender);
     if (article) senses.push({ article, lemma, gloss: text(node, "gloss") });
   }
-  if (!senses.length) return null;
+  if (!senses.length) return parseForm(doc, wanted);
   const articles = new Set(senses.map((x) => x.article));
   const article = articles.size > 1 || articles.has("both") ? "both" : [...articles][0];
   const hint =
@@ -51,6 +51,23 @@ export function parseAnswer(xml, query) {
       ? senses.map((x) => `${x.article} ${x.lemma} (${x.gloss})`).join(" / ")
       : "";
   return { article, hint };
+}
+
+// The word is not a noun of its own (e.g. a plural: "huizen"): the nouns it is a form of ("huis").
+// -> { article, hint, lemma, form: true } or null
+function parseForm(doc, wanted) {
+  const nouns = [];
+  for (const node of doc.querySelectorAll(":root > found_lemmata")) {
+    const { part, details } = parsePartOfSpeech(text(node, "lemma_part_of_speech"));
+    const lemma = text(node, "lemma");
+    const article = articleOfGender(details.gender);
+    if (part.startsWith("NOU") && article && lemma.toLowerCase() !== wanted && !nouns.some((n) => n.lemma === lemma && n.article === article)) nouns.push({ article, lemma });
+  }
+  if (!nouns.length) return null;
+  const articles = new Set(nouns.map((n) => n.article));
+  const article = articles.size > 1 || articles.has("both") ? "both" : [...articles][0];
+  const lemmas = [...new Set(nouns.map((n) => n.lemma))];
+  return { article, hint: "", lemma: lemmas[0], lemmas, form: true };
 }
 
 export function createWoordenlijst() {

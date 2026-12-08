@@ -64,7 +64,8 @@
     "rulesBoth": "Alcune parole prendono entrambi, il significato può cambiare",
     "rulesPlural": "Plurale: sempre de",
     "showHistoryLabel": "Mostra cronologia",
-    "showRulesLabel": "Mostra regole"
+    "showRulesLabel": "Mostra regole",
+    "reasonPlural": "«{plural}» è il plurale di «{word}»; il plurale vuole sempre de"
   },
   "languages": {
     "en": "Inglese",

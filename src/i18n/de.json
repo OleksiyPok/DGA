@@ -64,7 +64,8 @@
     "rulesBoth": "Manche Wörter haben beide, die Bedeutung kann wechseln",
     "rulesPlural": "Plural: immer de",
     "showHistoryLabel": "Verlauf anzeigen",
-    "showRulesLabel": "Regeln anzeigen"
+    "showRulesLabel": "Regeln anzeigen",
+    "reasonPlural": "„{plural}“ ist der Plural von „{word}“; der Plural hat immer de"
   },
   "languages": {
     "en": "Englisch",

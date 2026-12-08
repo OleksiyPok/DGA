@@ -64,7 +64,8 @@
     "rulesBoth": "Certains mots prennent les deux, le sens peut changer",
     "rulesPlural": "Pluriel : toujours de",
     "showHistoryLabel": "Afficher l'historique",
-    "showRulesLabel": "Afficher les règles"
+    "showRulesLabel": "Afficher les règles",
+    "reasonPlural": "« {plural} » est le pluriel de « {word} » ; le pluriel prend toujours de"
   },
   "languages": {
     "en": "Anglais",

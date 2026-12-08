@@ -7,20 +7,20 @@ const split = (s) => s.trim().split(/\s+/);
 export const DE_WORDS = split(`
 datum petroleum man vrouw jongen school tafel stoel deur auto fiets straat stad tijd dag week maand nacht avond ochtend morgen middag
 kat hond vogel vis boom bloem tuin kamer keuken kerk winkel markt vriend vriendin familie moeder vader zus broer
-dochter zoon oma opa tante oom leraar docent dokter student les vraag antwoord reden manier kans keuze taal naam stem
+dochter zoon oma opa tante oom leraar docent dokter student les vraag reden manier kans keuze taal naam stem
 hand voet arm neus mond tand rug borst buik hals huid ziel wereld aarde zon maan ster lucht zee rivier berg weg brug
 trein bus tram boot luchthaven haven bank brief krant computer televisie radio lamp klok sleutel tas jas broek rok
 jurk schoen sok hoed muts trui fles kop beker lepel vork schaal pan pen kaart foto film muziek kunst geschiedenis
 wetenschap regering overheid politiek economie maatschappij gemeente regio provincie grens oorlog vrede vrijheid
-gezondheid ziekte pijn koorts appel peer banaan sinaasappel aardappel groente tomaat ui wortel soep saus taart koek
-koekje melk koffie thee wijn boter kaas rijst suiker eend koe kip olifant leeuw tijger beer vlieg mug spin muis rat
+gezondheid ziekte pijn koorts peer banaan sinaasappel aardappel groente tomaat ui wortel soep saus taart koek
+melk koffie thee wijn boter kaas rijst suiker eend koe kip olifant leeuw tijger beer vlieg mug spin muis rat
 kikker slang haai walvis lente zomer herfst winter maandag dinsdag woensdag donderdag vrijdag zaterdag zondag vloer
 muur trap zolder kelder gang badkamer slaapkamer woonkamer eetkamer tent hut villa flat woning verdieping bakker
 slager boer buurman buurvrouw baas chef collega klant gast gids kok ober agent soldaat koning koningin prins prinses
 president minister burgemeester rechter advocaat politie brandweer ambulance arts verpleegster apotheker apotheek doos
 zak emmer kist kast lade plank spiegel mat deken matras borrel pint limonade cola frisdrank winkelwagen portemonnee
 bril ring ketting armband fabriek bakkerij slagerij bibliotheek universiteit kantine kroeg bar disco bioscoop
-schouwburg bocht hoek rand kant zijde richting afstand maat lengte breedte hoogte diepte sneeuw regen wind storm mist
+schouwburg bocht hoek rand zijde richting afstand maat lengte breedte hoogte diepte sneeuw regen wind storm mist
 bliksem donder wolk hitte kou vorst vakantie reis reiziger koffer vlucht reservering prijs rekening kassa munt pinpas
 baan job carriere sollicitatie vergadering afspraak planning opdracht taak ervaring vaardigheid gedachte mening
 oplossing vergelijking som bladzijde pagina regel zin letter klinker serie aflevering omroep zender website app e-mail
@@ -34,14 +34,14 @@ methode theorie wet norm telefoon
 
 // Nouns with "het"
 export const HET_WORDS = split(`
-huis boek water brood kind werk geld bed raam dier ei feest gat glas hart hoofd jaar kantoor licht lied meisje mes
+antwoord koekje huis boek water brood kind werk geld bed raam dier ei feest gat glas hart hoofd jaar kantoor licht lied meisje mes
 nieuws oog paard papier plein rijk schip spel stuk toilet uur woord weer vlees zout zand haar oor been bad dorp eiland
 gebouw gebied geluid gezin gezicht huwelijk idee kasteel klooster koninkrijk leven lichaam meer museum nest net nummer
-ontbijt onderwerp plan programma punt recht resultaat restaurant schilderij seizoen systeem theater tijdschrift
+ontbijt onderwerp plan programma recht resultaat restaurant schilderij seizoen systeem theater tijdschrift
 trottoir verhaal vliegtuig voorbeeld weekend ziekenhuis zwembad station stadhuis internet cafe centrum bedrijf beeld
-besluit bier blad blok bord bureau dak deel dessert diner doek einde fruit gedicht gevoel gewicht gras hek hotel
+besluit bier blad blok bord bureau dak deel dessert diner einde fruit gedicht gevoel gewicht gras hek hotel
 instituut kaartje kamp kruid lam lawaai leger lid lokaal loon middel model monster mysterie nadeel niveau object
-ongeluk onderwijs oordeel oppervlak orgaan pak park patroon perk pistool plaatje plastic podium publiek raadsel
+ongeluk onderwijs oordeel oppervlak orgaan pak park perk pistool plaatje plastic podium publiek raadsel
 rapport schaap scherm schrift signaal slot spoor sprookje stadion standbeeld strand team tekort tempo terras toneel
 touw varken veld venster verbod verkeer verlof verleden verschil vest vet vuur wapen wiel wild woud zeil zwaard ijs
 tuig ding vak boekje potlood zonlicht gezelschap landschap gebruik gesprek geluk gevaar geheim geschenk gerecht
@@ -51,7 +51,7 @@ meubel keukengerei servies bestek glaswerk rund kuiken konijn hert paardrijden v
 onkruid hout riet mos broodje beleg ontbijtgraan spek gehakt worstje voedsel menu kwartaal semester trimester moment
 ogenblik halfuur kwartier vaderland moederland buitenland binnenland district continent werelddeel schiereiland
 gehucht perron kanaal duin gebergte dal plateau toestel apparaat gereedschap instrument hulpmiddel materiaal metaal
-ijzer staal goud zilver koper lood karton cijfer getal bedrag saldo budget tarief percentage aantal gemiddelde totaal
+ijzer staal goud zilver lood karton cijfer getal bedrag saldo budget tarief percentage aantal gemiddelde totaal
 zinnetje voorvoegsel achtervoegsel werkwoord lidwoord voornaamwoord experiment document monument argument element
 fundament parlement departement testament toerisme socialisme kapitalisme racisme reisbureau uitje avontuur dagblad
 weekblad probleem vraagstuk onderzoek bewijs verslag advies bericht bestaan lot noodlot volk personeel bestuur kabinet
@@ -68,6 +68,12 @@ export const BOTH_WORDS = {
   bos: "de bos (bos bloemen, bundel) / het bos (woud)",
   pad: "het pad (weg, route) / de pad (amfibie)",
   wei: "de wei (weiland) / het wei (melkproduct)",
+  appel: "de appel (vrucht) / het appel (hoger beroep)",
+  doek: "de doek (lap stof) / het doek (schilderij, scherm)",
+  kant: "de kant (zijkant) / het kant (weefsel, kantwerk)",
+  koper: "de koper (iemand die koopt) / het koper (metaal)",
+  patroon: "het patroon (model) / de patroon (baas; huls met lading)",
+  punt: "de punt (spits) / het punt (plaats, kwestie, doelpunt)",
 };
 
 // Suffix rules: [suffix, article, confidence, minimum length of the word]. The longest suffix wins.

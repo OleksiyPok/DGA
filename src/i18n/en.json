@@ -64,7 +64,8 @@
     "rulesBoth": "Some words take both, the meaning may change",
     "rulesPlural": "Plural: always de",
     "showHistoryLabel": "Show history",
-    "showRulesLabel": "Show rules"
+    "showRulesLabel": "Show rules",
+    "reasonPlural": "“{plural}” is the plural of “{word}”; the plural always takes de"
   },
   "languages": {
     "en": "English",

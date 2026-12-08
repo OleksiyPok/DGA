@@ -64,7 +64,8 @@
     "rulesBoth": "Algumas palavras levam ambos, o significado pode mudar",
     "rulesPlural": "Plural: sempre de",
     "showHistoryLabel": "Mostrar histórico",
-    "showRulesLabel": "Mostrar regras"
+    "showRulesLabel": "Mostrar regras",
+    "reasonPlural": "«{plural}» é o plural de «{word}»; o plural leva sempre de"
   },
   "languages": {
     "en": "Inglês",

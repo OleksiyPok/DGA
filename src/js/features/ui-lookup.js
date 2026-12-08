@@ -29,6 +29,7 @@ export function createUiLookup(ctx) {
 
   // The explanation of the answer. An answer of Woordenlijst.org has a rule only if the rules agree with it
   function reasonText(r) {
+    if (r.source === "woordenlijst" && r.detail?.plural) return utils.fillTemplate(t("reasonPlural"), { plural: r.detail.plural, word: r.detail.lemmas.join(" / ") });
     if (r.source === "woordenlijst") return r.rule ? ruleText(r.rule) : "";
     return ruleText(r);
   }
