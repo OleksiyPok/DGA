@@ -1,67 +1,187 @@
 <div class="help-content" lang="en" dir="ltr">
   <section class="help-section" id="help-about">
     <h2>Program Purpose</h2>
-    <p>Dutch Grammar: Articles tells you which article a Dutch noun takes: de or het. Type a noun, and the program shows the article, how it was found and how sure the answer is.</p>
+    <p>
+      Dutch Grammar: Articles tells you which article a Dutch noun takes: de or
+      het. Type a noun, and the program shows the article, how it was found and
+      how sure the answer is.
+    </p>
   </section>
 
   <section class="help-section" id="help-main">
     <h2>Main screen</h2>
     <figure class="help-shot" data-shot="main-overview">
-      <img src="docs/help/img/main-overview.png" alt="Main screen with an answer" loading="lazy" />
+      <img
+        src="docs/help/img/main-overview.png"
+        alt="Main screen with an answer"
+        loading="lazy"
+      />
       <figcaption>Main screen with an answer</figcaption>
     </figure>
     <ol class="help-legend">
-      <li value="1"><b>Menu</b> (⋮): a short list with Information (this window), Settings and About (version, author and the source of the data).</li>
-      <li value="2"><b>Information</b> <span class="help-framed"><svg class="help-ico" aria-hidden="true"><use href="#i-info" /></svg></span>: opens this window. It explains every numbered element of the screen; the language of the text can be chosen at the top.</li>
-      <li value="3"><b>Settings</b> <span class="help-framed"><svg class="help-ico" aria-hidden="true"><use href="#i-gear" /></svg></span>: opens the settings: the online check, the length of the history, the language of the program and the colours.</li>
-      <li value="4"><b>Mode</b> <svg class="help-ico" aria-hidden="true"><use href="#i-mode-normal" /></svg>: switches the colour mode of the screen. Each press gives the next one: Contrast (bright and sharp, for daylight), Normal, Evening and Night (soft, for the dark).</li>
-      <li value="5"><b>Word field</b>: the place for the noun you are looking for. Type it with or without «de» or «het» in front; a plural form is fine too. Enter starts the check.</li>
-      <li value="6"><b>Microphone</b> <svg class="help-ico" aria-hidden="true"><use href="#i-mic" /></svg>: say the word in Dutch instead of typing it. The word appears in the field and is checked at once. Press again to stop listening. The button is missing if the browser has no speech recognition.</li>
+      <li value="1">
+        <b>Menu</b> (⋮): a short list with Information (this window), Settings
+        and About (version, author and the source of the data).
+      </li>
+      <li value="2">
+        <b>Information</b>
+        <span class="help-framed"
+          ><svg class="help-ico" aria-hidden="true">
+            <use href="#i-info" /></svg></span
+        >: opens this window. It explains every numbered element of the screen;
+        the language of the text can be chosen at the top.
+      </li>
+      <li value="3">
+        <b>Settings</b>
+        <span class="help-framed"
+          ><svg class="help-ico" aria-hidden="true">
+            <use href="#i-gear" /></svg></span
+        >: opens the settings: the online check, the length of the history, the
+        language of the program and the colours.
+      </li>
+      <li value="4">
+        <b>Mode</b>
+        <svg class="help-ico" aria-hidden="true">
+          <use href="#i-mode-normal" /></svg
+        >: switches the colour mode of the screen. Each press gives the next
+        one: Contrast (bright and sharp, for daylight), Normal, Evening and
+        Night (soft, for the dark).
+      </li>
+      <li value="5">
+        <b>Word field</b>: the place for the noun you are looking for. Type it
+        with or without «de» or «het» in front; a plural form is fine too. Enter
+        starts the check.
+      </li>
+      <li value="6">
+        <b>Microphone</b>
+        <svg class="help-ico" aria-hidden="true"><use href="#i-mic" /></svg>:
+        say the word in Dutch instead of typing it. The word appears in the
+        field and is checked at once. Press again to stop listening. The button
+        is missing if the browser has no speech recognition.
+      </li>
       <li value="7"><b>Check</b>: starts the check, the same as Enter.</li>
-      <li value="8"><b>Answer block</b>: the word with its article, the reason for the answer and how sure it is (see «How to read the answer»). The block itself never changes colour; only the article does.</li>
-      <li value="9"><b>Recent words</b>: the words you checked lately, with their articles. Press a word to check it again.</li>
-      <li value="10"><b>Clear history</b> <svg class="help-ico" aria-hidden="true"><use href="#i-clear" /></svg>: removes all recent words.</li>
-      <li value="11"><b>Rules</b>: a collapsible reminder of the main rules for de and het. Press its title to open or close it.</li>
+      <li value="8">
+        <b>Answer block</b>: the word with its article, the reason for the
+        answer and how sure it is (see «How to read the answer»). The block
+        itself never changes colour; only the article does.
+      </li>
+      <li value="9">
+        <b>Recent words</b>: the words you checked lately, with their articles.
+        Press a word to check it again.
+      </li>
+      <li value="10">
+        <b>Clear history</b>
+        <svg class="help-ico" aria-hidden="true"><use href="#i-clear" /></svg>:
+        removes all recent words.
+      </li>
+      <li value="11">
+        <b>Rules</b>: a collapsible reminder of the main rules for de and het.
+        Press its title to open or close it.
+      </li>
     </ol>
   </section>
 
   <section class="help-section" id="help-result">
     <h2>How to read the answer</h2>
     <figure class="help-shot" data-shot="result">
-      <img src="docs/help/img/result.png" alt="The parts of an answer" loading="lazy" />
+      <img
+        src="docs/help/img/result.png"
+        alt="The parts of an answer"
+        loading="lazy"
+      />
       <figcaption>The parts of an answer</figcaption>
     </figure>
     <ol class="help-legend">
-      <li value="1"><b>Article</b>: de or het, each in its own colour. For a word that takes both, two lines are shown: one with de and one with het.</li>
-      <li value="2"><b>Word</b>: the word that was checked, in the same size as the article, in lower case and without «de» or «het» in front.</li>
-      <li value="3"><b>Reason</b>: how the answer was found. «The word is in the dictionary of the app»: taken from the small dictionary built into the program. «Diminutive», «Compound word», «Ending…», «Beginning…»: worked out by a rule from the shape of the word. «No rule found»: a guess, because most Dutch nouns are de.</li>
-      <li value="4"><b>Note</b>: for a word with both articles, the meaning of each one (for example, de bal is a ball, het bal is a dance).</li>
-      <li value="5"><b>Certainty</b>: Certain (green) is an answer from a dictionary, Likely (orange) comes from a rule, Guess (red) is the last resort. While the answer of Woordenlijst.org is awaited, «Checking online…» is shown next to it, and the first answer can still change.</li>
+      <li value="1">
+        <b>Article</b>: de or het, each in its own colour. For a word that takes
+        both, two lines are shown: one with de and one with het.
+      </li>
+      <li value="2">
+        <b>Word</b>: the word that was checked, in the same size as the article,
+        in lower case and without «de» or «het» in front.
+      </li>
+      <li value="3">
+        <b>Reason</b>: how the answer was found. «The word is in the dictionary
+        of the app»: taken from the small dictionary built into the program.
+        «Diminutive», «Compound word», «Ending…», «Beginning…»: worked out by a
+        rule from the shape of the word. «No rule found»: a guess, because most
+        Dutch nouns are de.
+      </li>
+      <li value="4">
+        <b>Note</b>: for a word with both articles, the meaning of each one (for
+        example, de bal is a ball, het bal is a dance).
+      </li>
+      <li value="5">
+        <b>Certainty</b>: Certain (green) is an answer from a dictionary, Likely
+        (orange) comes from a rule, Guess (red) is the last resort. While the
+        answer of Woordenlijst.org is awaited, «Checking online…» is shown next
+        to it, and the first answer can still change.
+      </li>
     </ol>
-    <p class="help-note">If you enter a plural («huizen»), the answer is given for the singular («het huis»), and the reason says that the plural always takes de.</p>
+    <p class="help-note">
+      If you enter a plural («huizen»), the answer is given for the singular
+      («het huis»), and the reason says that the plural always takes de.
+    </p>
   </section>
 
   <section class="help-section" id="help-settings">
     <h2>Settings</h2>
-    <p>Open the settings with the <span class="help-framed"><svg class="help-ico" aria-hidden="true"><use href="#i-gear" /></svg></span> button or from the menu. A change is applied at once.</p>
+    <p>
+      Open the settings with the
+      <span class="help-framed"
+        ><svg class="help-ico" aria-hidden="true"><use href="#i-gear" /></svg
+      ></span>
+      button or from the menu. A change is applied at once.
+    </p>
     <figure class="help-shot" data-shot="settings">
       <img src="docs/help/img/settings.png" alt="Settings" loading="lazy" />
       <figcaption>Settings</figcaption>
     </figure>
     <ol class="help-legend">
-      <li value="1"><b>Online check</b>: On asks Woordenlijst.org about every word (an internet connection is needed). Off uses only the dictionary and the rules built into the program, so the answers are less certain.</li>
-      <li value="2"><b>History length</b>: how many recent words are kept: 5, 10, 20 or 30.</li>
-      <li value="3"><b>Show history</b>: shows or hides the block of recent words under the answer.</li>
-      <li value="4"><b>Show rules</b>: shows or hides the block with the reminder of the rules.</li>
-      <li value="5"><b>Interface</b>: the language of the program: its buttons, hints and messages. It does not change the Dutch words.</li>
-      <li value="6"><b>Theme</b>: the colour palette of the program. Choose the one that is pleasant to look at.</li>
-      <li value="7"><b>Mode</b>: Contrast, Normal, Evening or Night. It works together with the Mode button on the main screen: change it in either place and the other follows.</li>
-      <li value="8"><b>Reset defaults</b> <svg class="help-ico" aria-hidden="true"><use href="#i-reset" /></svg>: returns all settings to their original values.</li>
+      <li value="1">
+        <b>Online check</b>: On asks Woordenlijst.org about every word (an
+        internet connection is needed). Off uses only the dictionary and the
+        rules built into the program, so the answers are less certain.
+      </li>
+      <li value="2">
+        <b>History length</b>: how many recent words are kept: 5, 10, 15, 20, 25
+        or 30.
+      </li>
+      <li value="3">
+        <b>Show history</b>: shows or hides the block of recent words under the
+        answer.
+      </li>
+      <li value="4">
+        <b>Show rules</b>: shows or hides the block with the reminder of the
+        rules.
+      </li>
+      <li value="5">
+        <b>Interface</b>: the language of the program: its buttons, hints and
+        messages. It does not change the Dutch words.
+      </li>
+      <li value="6">
+        <b>Theme</b>: the colour palette of the program. Choose the one that is
+        pleasant to look at.
+      </li>
+      <li value="7">
+        <b>Mode</b>: Contrast, Normal, Evening or Night. It works together with
+        the Mode button on the main screen: change it in either place and the
+        other follows.
+      </li>
+      <li value="8">
+        <b>Reset defaults</b>
+        <svg class="help-ico" aria-hidden="true"><use href="#i-reset" /></svg>:
+        returns all settings to their original values.
+      </li>
     </ol>
   </section>
 
   <section class="help-section" id="help-data">
     <h2>Data</h2>
-    <p class="help-note">The articles come from Woordenlijst Nederlandse Taal (woordenlijst.org), © Nederlandse Taalunie. The online check needs an internet connection; without it the program uses its own small dictionary and rules.</p>
+    <p class="help-note">
+      The articles come from Woordenlijst Nederlandse Taal (woordenlijst.org), ©
+      Nederlandse Taalunie. The online check needs an internet connection;
+      without it the program uses its own small dictionary and rules.
+    </p>
   </section>
 </div>
