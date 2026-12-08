@@ -35,27 +35,19 @@
 }
 .result-main {
   display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0 10px;
+  flex-direction: column;
   font-size: 26px;
-  line-height: 1.25;
+  font-weight: 700;
+  line-height: 1.3;
 }
-.result-article {
-  font-weight: 800;
+.result-line {
+  overflow-wrap: anywhere;
 }
-.result-block[data-article="de"] .result-article {
+.result-article[data-article="de"] {
   color: var(--primary);
 }
-.result-block[data-article="het"] .result-article {
-  color: var(--warning);
-}
-.result-block[data-article="both"] .result-article {
-  color: var(--success);
-}
-.result-word {
-  font-weight: 600;
-  overflow-wrap: anywhere;
+.result-article[data-article="het"] {
+  color: var(--danger);
 }
 .result-reason,
 .result-hint,

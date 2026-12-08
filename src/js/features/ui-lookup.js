@@ -44,8 +44,7 @@ export function createUiLookup(ctx) {
     E.resultBlock.hidden = false;
     if (!answer.result) {
       E.resultBlock.dataset.article = "none";
-      E.resultArticle.textContent = "";
-      E.resultWord.textContent = "";
+      E.resultLines.replaceChildren();
       E.resultReason.textContent = t("invalidWord");
       E.resultHint.textContent = "";
       E.resultConfidence.textContent = "";
@@ -54,8 +53,20 @@ export function createUiLookup(ctx) {
     }
     const r = answer.result;
     E.resultBlock.dataset.article = r.article;
-    E.resultArticle.textContent = r.article === "both" ? "de/het" : r.article;
-    E.resultWord.textContent = r.word;
+    // One line per article: "de word" / "het word" (two lines when both are possible)
+    const articles = r.article === "both" ? ["de", "het"] : [r.article];
+    E.resultLines.replaceChildren(
+      ...articles.map((art) => {
+        const line = document.createElement("div");
+        line.className = "result-line";
+        const a = document.createElement("span");
+        a.className = "result-article";
+        a.dataset.article = art;
+        a.textContent = art;
+        line.append(a, " ", r.word);
+        return line;
+      }),
+    );
     E.resultReason.textContent = reasonText(r);
     E.resultHint.textContent = r.detail?.hint || "";
     E.resultConfidence.textContent = t("confidence" + r.confidence[0].toUpperCase() + r.confidence.slice(1));
