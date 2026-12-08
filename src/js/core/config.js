@@ -1,7 +1,7 @@
 // Constants and the default settings (config/config.json).
 
 // Shown on the main screen (change it with every change of the app)
-export const APP_VERSION = "1.1.3";
+export const APP_VERSION = "1.1.4";
 
 // Key of the saved settings in localStorage
 export const STORAGE_KEY = "DGA-settings";
@@ -13,6 +13,9 @@ export const HISTORY_KEY = "DGA-history";
 export const LOOKUP_URL =
   "https://woordenlijst.org/MolexServe/lexicon/find_wordform";
 export const LOOKUP_TIMEOUT_MS = 15000;
+
+// Language of the voice input
+export const SPEECH_LANG = "nl-NL";
 
 // Folder of the help pages
 export const HELP_DIR = "docs/help/";

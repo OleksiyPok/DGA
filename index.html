@@ -47,6 +47,15 @@
         <path d="M21 3v5h-5" />
       </symbol>
 
+      <symbol id="i-mic" viewBox="0 0 24 24">
+        <rect x="9" y="2" width="6" height="12" rx="3" />
+        <path d="M5 11a7 7 0 0 0 14 0M12 18v3M9 21h6" />
+      </symbol>
+      <symbol id="i-mic-stop" viewBox="0 0 24 24">
+        <rect x="7" y="2" width="6" height="10" rx="3" />
+        <path d="M4 10a6 6 0 0 0 12 0M10 16v4M7 20h6" />
+        <rect x="15" y="14" width="7" height="7" rx="1.5" fill="currentColor" stroke="none" />
+      </symbol>
       <symbol id="i-clear" viewBox="0 0 24 24">
         <path d="M6 6l12 12M18 6L6 18" />
       </symbol>
@@ -104,21 +113,23 @@
           </button>
         </div>
 
-        <div class="section-row">
-          <form class="section-block word-block" id="wordForm" autocomplete="off">
-            <label for="wordInput" id="wordLabel" data-i18n="wordLabel">Dutch noun</label>
-            <div class="word-input-row">
-              <input type="text" id="wordInput" class="word-input" data-i18n-placeholder="wordPlaceholder" placeholder="huis" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="search" maxlength="60" />
-              <button type="button" class="icon-btn clear-btn" id="clearBtn" title="Clear" aria-label="Clear">
-                <svg class="ico" aria-hidden="true"><use href="#i-clear" /></svg>
-              </button>
-            </div>
-            <button type="submit" class="check-btn" id="checkBtn" data-i18n="checkBtnLabel" data-i18n-title="checkBtnTitle">Check</button>
+        <div class="section-block-source">
+          <form class="search-row" id="wordForm" role="search" autocomplete="off">
+            <input type="text" id="wordInput" class="word-input" lang="nl" autocomplete="off" maxlength="60" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="search" placeholder="Dutch noun" aria-label="Dutch noun" />
+            <button type="button" id="micBtn" class="icon-btn mic-btn" title="Voice input" aria-label="Voice input">
+              <svg class="ico ico-mic" aria-hidden="true"><use href="#i-mic" /></svg>
+              <svg class="ico ico-stop" aria-hidden="true"><use href="#i-mic-stop" /></svg>
+            </button>
+            <button type="submit" id="checkBtn" class="search-btn" data-i18n="checkBtnLabel">Check</button>
           </form>
+        </div>
 
-          <div class="section-block result-block" id="resultBlock" data-article="none" aria-live="polite">
-            <div class="result-article" id="resultArticle">?</div>
-            <div class="result-word" id="resultWord"></div>
+        <div class="section-row">
+          <div class="result-block" id="resultBlock" data-article="none" aria-live="polite" hidden>
+            <div class="result-main">
+              <span class="result-article" id="resultArticle"></span>
+              <span class="result-word" id="resultWord"></span>
+            </div>
             <div class="result-reason" id="resultReason"></div>
             <div class="result-hint" id="resultHint"></div>
             <div class="result-meta">

@@ -9,6 +9,7 @@ import { createApp } from "./features/app.js";
 import { createArticles } from "./features/articles.js";
 import { createDeveloper } from "./features/developer.js";
 import { createLookup } from "./features/lookup.js";
+import { createSpeech } from "./features/speech.js";
 import { initSnap } from "./features/scroll-steps.js";
 import { createUI } from "./features/ui.js";
 import { createWoordenlijst } from "./features/woordenlijst.js";
@@ -31,5 +32,6 @@ const App = createApp({
   lookup: Lookup,
 });
 
+createSpeech({ bus: bus, ui: UI });
 App.init();
 initSnap();

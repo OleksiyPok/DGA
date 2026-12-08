@@ -2,6 +2,8 @@
 @import url("base.css");
 @import url("main-screen.css");
 @import url("lookup.css");
+@import url("text-fields.css");
+@import url("text-buttons.css");
 @import url("settings-window.css");
 @import url("developer.css");
 @import url("modals.css");

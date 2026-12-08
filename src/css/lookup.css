@@ -1,145 +1,98 @@
-/* ---------- The main page: input of the word, the answer (de / het), the history ---------- */
+/* ---------- The main page: the answer (de / het) and the history ---------- */
 .section-row {
   display: flex;
   flex-direction: column;
   width: 100%;
   gap: var(--block-gap);
+  padding-top: var(--block-gap);
 }
 .section-block {
   display: flex;
   flex-direction: column;
-  justify-content: space-around;
   gap: var(--block-gap);
   width: 100%;
-  padding: 10px;
+  padding: 8px 12px;
   background: var(--surface-color);
   border: 2px solid var(--border-color);
-  border-radius: 15px;
-  box-shadow: 0 4px 12px var(--shadow-light);
+  border-radius: 8px;
 }
 
-/* Input of the word */
-.word-input-row {
+/* The answer: a strict card: "article word", under it the rule. de / het differ by the colour of the left edge and of the article */
+.result-block {
   display: flex;
-  flex-direction: row;
-  align-items: center;
-  gap: 8px;
+  flex-direction: column;
+  gap: 2px;
   width: 100%;
-}
-.word-input {
-  flex: 1 1 0;
-  width: auto;
-  min-width: 0;
-  height: 44px;
-  padding: 4px 12px;
+  padding: 8px 12px;
+  background: var(--surface-color);
   border: 2px solid var(--border-color);
+  border-inline-start-width: 6px;
   border-radius: 8px;
-  font: 600 1.4em sans-serif;
+  direction: ltr;
   text-align: left;
 }
-.word-input::placeholder {
-  color: var(--text-placeholder);
-  font-weight: 400;
-}
-.word-input:focus {
-  border-color: var(--border-focus);
-}
-.check-btn {
-  max-width: none;
-  height: 44px;
-  font-size: 1.1em;
-}
-
-/* Line icon buttons (clear) */
-.icon-btn {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex: 0 0 auto;
-  width: 44px;
-  height: 44px;
-  padding: 0;
-  background: none;
-  border: 2px solid var(--border-color);
-  border-radius: 8px;
-}
-.icon-btn .ico {
-  display: block;
-  width: 20px;
-  height: 20px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 2.2;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-.icon-btn:active {
-  color: var(--icon-active-color, var(--primary-active));
-}
-@media (hover: hover) {
-  .icon-btn:hover {
-    color: var(--icon-hover-color, var(--primary));
-  }
-}
-
-/* The answer: "de" and "het" have two different looks, so they differ not only by colour */
-.result-block {
-  align-items: center;
-  justify-content: flex-start;
-  gap: 4px;
-  min-height: 200px;
-  text-align: center;
-}
-.result-article {
-  margin-top: 4px;
-  font: 800 4.2em/1.1 sans-serif;
-  letter-spacing: 0.02em;
-  color: var(--text-muted);
+.result-block[hidden] {
+  display: none;
 }
 .result-block[data-article="de"] {
-  border-color: var(--primary);
+  border-inline-start-color: var(--primary);
+}
+.result-block[data-article="het"] {
+  border-inline-start-color: var(--warning);
+}
+.result-block[data-article="both"] {
+  border-inline-start-color: var(--success);
+}
+.result-main {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 10px;
+  font-size: 26px;
+  line-height: 1.25;
+}
+.result-article {
+  font-weight: 800;
 }
 .result-block[data-article="de"] .result-article {
   color: var(--primary);
 }
-.result-block[data-article="het"] {
-  border-color: var(--warning);
-  border-style: dashed;
-}
 .result-block[data-article="het"] .result-article {
   color: var(--warning);
 }
-.result-block[data-article="both"] {
-  border-color: var(--success);
-}
 .result-block[data-article="both"] .result-article {
   color: var(--success);
-  font-size: 3em;
 }
 .result-word {
-  font-size: 1.5em;
   font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.result-reason,
+.result-hint,
+.result-meta {
+  font-size: 14px;
+  line-height: 1.35;
   overflow-wrap: anywhere;
 }
 .result-reason {
   color: var(--text-color);
-  font-size: 0.95em;
-  overflow-wrap: anywhere;
 }
 .result-hint {
   color: var(--text-muted);
-  font-size: 0.9em;
   font-style: italic;
-  overflow-wrap: anywhere;
 }
 .result-meta {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
-  gap: 8px;
-  min-height: 1.4em;
-  font-size: 0.85em;
+  gap: 0 10px;
   color: var(--text-muted);
+  font-size: 12px;
+}
+.result-reason:empty,
+.result-hint:empty,
+.result-meta:empty,
+.result-status:empty {
+  display: none;
 }
 .result-confidence {
   font-weight: 600;
@@ -169,9 +122,22 @@
   color: var(--text-muted);
 }
 .history-clear-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
   width: 32px;
   height: 32px;
+  padding: 0;
   border-width: 1px;
+}
+.history-clear-btn .ico {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 .history-list {
   display: flex;

@@ -40,7 +40,7 @@ export function createUI({ bus, store, config, langLoader, utils }) {
       settingsWindow.closeSettingsModal();
     },
   });
-  const { updateUILabels } = labels;
+  const { updateUILabels, showAlert } = labels;
 
   const setSelect = (select, value, fallback) => {
     if (!select) return;
@@ -78,6 +78,7 @@ export function createUI({ bus, store, config, langLoader, utils }) {
   function bindHandlers() {
     const E = elements;
     lookup.bind();
+    E.micBtn?.addEventListener("click", () => bus.emit(EventTypes.MIC_TOGGLE));
     E.resetSettingsBtn?.addEventListener("click", () => bus.emit(EventTypes.SETTINGS_RESET));
     mirrors.attach();
     E.helpAppBtn?.addEventListener("click", () => bus.emit(EventTypes.UI_HELP_MODAL_OPEN));
@@ -142,6 +143,8 @@ export function createUI({ bus, store, config, langLoader, utils }) {
   return {
     elements,
     updateUILabels,
+    showAlert,
+    clearWord: lookup.clear,
     applySettingsToUI,
     readSettingsFromUI,
     setDeveloperVisibility,

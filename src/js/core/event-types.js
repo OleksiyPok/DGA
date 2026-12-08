@@ -19,6 +19,9 @@ export const EventTypes = Object.freeze({
   UI_ABOUT_MODAL_OPEN: "ui:aboutModal:open",
   UI_ABOUT_MODAL_CLOSE: "ui:aboutModal:close",
 
+  MIC_TOGGLE: "speech:micToggle",
+  MIC_ABORT: "speech:micAbort",
+
   // A word is sent to be checked: { word }
   WORD_SUBMIT: "word:submit",
   // The answer: { result, pending } (pending = the online check is still running)

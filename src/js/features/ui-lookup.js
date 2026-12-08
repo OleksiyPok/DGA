@@ -6,14 +6,12 @@ export function createUiLookup(ctx) {
 
   const t = (key) => view.texts[key] || "";
 
-  // The explanation of the answer, by the source of it
-  function reasonText(r) {
+  // The rule behind the answer: { source, detail, article } -> text (empty if there is no rule to tell)
+  function ruleText(r) {
     const d = r.detail || {};
     switch (r.source) {
       case "dictionary":
         return r.article === "both" ? t("reasonBoth") : t("reasonDictionary");
-      case "woordenlijst":
-        return ""; // the answer of Woordenlijst.org needs no explanation
       case "diminutive":
         return utils.fillTemplate(t("reasonDiminutive"), { suffix: "-" + d.suffix });
       case "compound":
@@ -22,29 +20,41 @@ export function createUiLookup(ctx) {
         return utils.fillTemplate(t("reasonSuffix"), { suffix: d.suffix, article: r.article });
       case "prefix":
         return utils.fillTemplate(t("reasonPrefix"), { suffix: d.suffix });
-      default:
+      case "default":
         return t("reasonDefault");
+      default:
+        return "";
     }
   }
 
-  function showEmpty(message = "") {
+  // The explanation of the answer. An answer of Woordenlijst.org has a rule only if the rules agree with it
+  function reasonText(r) {
+    if (r.source === "woordenlijst") return r.rule ? ruleText(r.rule) : "";
+    return ruleText(r);
+  }
+
+  function hide() {
+    E.resultBlock.hidden = true;
     E.resultBlock.dataset.article = "none";
-    E.resultArticle.textContent = "?";
-    E.resultWord.textContent = "";
-    E.resultReason.textContent = message || t("resultEmpty");
-    E.resultHint.textContent = "";
-    E.resultConfidence.textContent = "";
-    E.resultConfidence.dataset.level = "";
-    E.resultStatus.textContent = "";
   }
 
   function render() {
     const answer = view.result;
-    if (!answer) return showEmpty();
-    if (!answer.result) return showEmpty(t("invalidWord"));
+    if (!answer) return hide();
+    E.resultBlock.hidden = false;
+    if (!answer.result) {
+      E.resultBlock.dataset.article = "none";
+      E.resultArticle.textContent = "";
+      E.resultWord.textContent = "";
+      E.resultReason.textContent = t("invalidWord");
+      E.resultHint.textContent = "";
+      E.resultConfidence.textContent = "";
+      E.resultStatus.textContent = "";
+      return;
+    }
     const r = answer.result;
     E.resultBlock.dataset.article = r.article;
-    E.resultArticle.textContent = r.article === "both" ? "de / het" : r.article;
+    E.resultArticle.textContent = r.article === "both" ? "de/het" : r.article;
     E.resultWord.textContent = r.word;
     E.resultReason.textContent = reasonText(r);
     E.resultHint.textContent = r.detail?.hint || "";
@@ -75,6 +85,8 @@ export function createUiLookup(ctx) {
 
   function submit() {
     const word = E.wordInput.value;
+    bus.emit(EventTypes.MIC_ABORT);
+    E.wordInput.blur(); // closes the keyboard of a phone
     if (!word.trim()) {
       view.result = null;
       bus.emit(EventTypes.WORD_CLEAR);
@@ -89,7 +101,6 @@ export function createUiLookup(ctx) {
     view.result = null;
     bus.emit(EventTypes.WORD_CLEAR);
     render();
-    E.wordInput.focus();
   }
 
   function bind() {
@@ -97,7 +108,6 @@ export function createUiLookup(ctx) {
       e.preventDefault();
       submit();
     });
-    E.clearBtn?.addEventListener("click", clear);
     E.historyClearBtn?.addEventListener("click", () => bus.emit(EventTypes.HISTORY_CLEAR));
     E.historyList?.addEventListener("click", (e) => {
       const btn = e.target.closest("[data-word]");
@@ -113,5 +123,5 @@ export function createUiLookup(ctx) {
     render();
   }
 
-  return { bind, render };
+  return { bind, render, clear };
 }

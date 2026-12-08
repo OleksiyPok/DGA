@@ -31,7 +31,7 @@ export function createUiLabels(ctx) {
       [elements.settingsAppBtn, texts.settingsTitle],
       [elements.settingsAppCloseBtn, texts.closeBtnTitle],
       [elements.helpAppCloseBtn, texts.closeBtnTitle],
-      [elements.clearBtn, texts.clearBtnTitle],
+      [elements.micBtn, texts.micBtnTitle],
       [elements.historyClearBtn, texts.historyClearTitle],
     ].forEach(([el, text]) => {
       if (!el || !text) return;
@@ -46,9 +46,21 @@ export function createUiLabels(ctx) {
         if (text) o.textContent = text;
       });
     }
+    // The field has no visible label: its name is the hint in it
+    if (elements.wordInput && texts.wordLabel) {
+      elements.wordInput.placeholder = texts.wordLabel;
+      elements.wordInput.setAttribute("aria-label", texts.wordLabel);
+    }
+    document.documentElement.lang = lang;
+    document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
     ctx.onLabelsUpdated?.(texts);
     bus.emit(EventTypes.UI_TEXTS_UPDATE, { lang });
   }
 
-  return { updateUILabels };
+  // Shows a window with a message (key = key in the UI texts); `detail` is added after it
+  function showAlert(key, detail = "") {
+    alert((view.texts[key] || key) + detail);
+  }
+
+  return { updateUILabels, showAlert };
 }

@@ -20,7 +20,7 @@ export const SELECTORS = {
   developerPanel: "#developer",
   wordInput: "#wordInput",
   wordForm: "#wordForm",
-  clearBtn: "#clearBtn",
+  micBtn: "#micBtn",
   checkBtn: "#checkBtn",
   resultBlock: "#resultBlock",
   resultArticle: "#resultArticle",

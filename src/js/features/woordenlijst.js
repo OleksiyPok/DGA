@@ -29,20 +29,28 @@ export function articleOfGender(gender) {
   return het ? "het" : "de";
 }
 
-// The article from the XML answer: only the nouns written like the searched word are read
+// The answer from the XML: { article, hint } or null. Only the nouns written like the searched word are read.
+// hint = the meaning of every article when the word has both ("de bal (voorwerp) / het bal (danspartij)"), else "".
 export function parseAnswer(xml, query) {
   const doc = new DOMParser().parseFromString(xml, "application/xml");
   if (doc.querySelector("parsererror")) throw new Error("Bad XML");
   const wanted = String(query).toLowerCase();
-  const found = new Set();
+  const senses = []; // { article, lemma, gloss }
   for (const node of doc.querySelectorAll(":root > found_lemmata")) {
     const { part, details } = parsePartOfSpeech(text(node, "lemma_part_of_speech"));
-    if (!part.startsWith("NOU") || text(node, "lemma").toLowerCase() !== wanted) continue;
+    const lemma = text(node, "lemma");
+    if (!part.startsWith("NOU") || lemma.toLowerCase() !== wanted) continue;
     const article = articleOfGender(details.gender);
-    if (article) found.add(article);
+    if (article) senses.push({ article, lemma, gloss: text(node, "gloss") });
   }
-  if (found.has("both") || found.size === 2) return "both";
-  return found.size ? [...found][0] : null;
+  if (!senses.length) return null;
+  const articles = new Set(senses.map((x) => x.article));
+  const article = articles.size > 1 || articles.has("both") ? "both" : [...articles][0];
+  const hint =
+    article === "both" && senses.every((x) => x.gloss && x.article !== "both")
+      ? senses.map((x) => `${x.article} ${x.lemma} (${x.gloss})`).join(" / ")
+      : "";
+  return { article, hint };
 }
 
 export function createWoordenlijst() {
@@ -55,8 +63,7 @@ export function createWoordenlijst() {
       const url = `${LOOKUP_URL}?${new URLSearchParams({ database: "gig_pro_wrdlst", wordform: word, paradigm: "false", diminutive: "false" })}`;
       const res = await fetch(url, { signal: controller.signal });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      const article = parseAnswer(await res.text(), word);
-      return article ? { article } : null;
+      return parseAnswer(await res.text(), word);
     } catch (err) {
       console.warn("Woordenlijst.org is not available:", err?.message || err);
       return null;
