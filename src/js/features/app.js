@@ -50,6 +50,7 @@ export function createApp({ bus, config, langLoader, store, ui, utils, developer
     bus.on(EventTypes.SETTINGS_APPLY_TO_UI, ({ saveFromUI }) => {
       const s = ui.readSettingsFromUI();
       store.setSettings(s);
+      ui.applyVisibility(s);
       if (saveFromUI) store.saveSettings(s, ui.elements);
     });
 

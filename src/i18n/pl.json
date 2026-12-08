@@ -62,7 +62,9 @@
     "rulesEndE": "Wyrazy na -e: zwykle de",
     "rulesBeings": "Osoby i zwierzęta według płci",
     "rulesBoth": "Niektóre wyrazy mają oba, znaczenie może się zmieniać",
-    "rulesPlural": "Liczba mnoga: zawsze de"
+    "rulesPlural": "Liczba mnoga: zawsze de",
+    "showHistoryLabel": "Pokaż historię",
+    "showRulesLabel": "Pokaż reguły"
   },
   "languages": {
     "en": "Angielski",

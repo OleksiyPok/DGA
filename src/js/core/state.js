@@ -36,6 +36,9 @@ export function createState({ bus, config }) {
     out.thema = THEME_VALUES.includes(resolveThemaKey(stored?.thema)) ? resolveThemaKey(stored.thema) : defaults?.thema;
     out.onlineLookup = allowed(onlineSelect, stored?.onlineLookup) ? String(stored.onlineLookup) : defaults?.onlineLookup;
     out.historySize = allowed(historySelect, stored?.historySize) ? parseInt(stored.historySize, 10) : defaults?.historySize;
+    const flag = (v, d) => (typeof v === "boolean" ? v : d !== false);
+    out.showHistory = flag(stored?.showHistory, defaults?.showHistory);
+    out.showRules = flag(stored?.showRules, defaults?.showRules);
     return out;
   }
 

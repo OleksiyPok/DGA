@@ -62,7 +62,9 @@
     "rulesEndE": "Woorden op -e: meestal de",
     "rulesBeings": "Personen en dieren volgen hun geslacht",
     "rulesBoth": "Sommige woorden hebben beide, de betekenis kan wisselen",
-    "rulesPlural": "Meervoud: altijd de"
+    "rulesPlural": "Meervoud: altijd de",
+    "showHistoryLabel": "Geschiedenis tonen",
+    "showRulesLabel": "Regels tonen"
   },
   "languages": {
     "en": "Engels",

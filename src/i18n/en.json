@@ -62,7 +62,9 @@
     "rulesEndE": "Words ending in -e: usually de",
     "rulesBeings": "People and animals follow their sex",
     "rulesBoth": "Some words take both, the meaning may change",
-    "rulesPlural": "Plural: always de"
+    "rulesPlural": "Plural: always de",
+    "showHistoryLabel": "Show history",
+    "showRulesLabel": "Show rules"
   },
   "languages": {
     "en": "English",

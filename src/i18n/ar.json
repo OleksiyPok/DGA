@@ -62,7 +62,9 @@
     "rulesEndE": "الكلمات المنتهية بـ -e: غالبًا de",
     "rulesBeings": "الأشخاص والحيوانات حسب الجنس",
     "rulesBoth": "بعض الكلمات تأخذ الاثنتين وقد يتغير المعنى",
-    "rulesPlural": "الجمع: دائمًا de"
+    "rulesPlural": "الجمع: دائمًا de",
+    "showHistoryLabel": "إظهار السجل",
+    "showRulesLabel": "إظهار القواعد"
   },
   "languages": {
     "en": "الإنجليزية",

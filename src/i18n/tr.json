@@ -62,7 +62,9 @@
     "rulesEndE": "-e ile biten kelimeler: genellikle de",
     "rulesBeings": "Kişiler ve hayvanlar cinsiyetine göre",
     "rulesBoth": "Bazı kelimeler ikisini de alır, anlam değişebilir",
-    "rulesPlural": "Çoğul: her zaman de"
+    "rulesPlural": "Çoğul: her zaman de",
+    "showHistoryLabel": "Geçmişi göster",
+    "showRulesLabel": "Kuralları göster"
   },
   "languages": {
     "en": "İngilizce",

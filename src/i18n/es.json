@@ -62,7 +62,9 @@
     "rulesEndE": "Palabras en -e: normalmente de",
     "rulesBeings": "Personas y animales según su sexo",
     "rulesBoth": "Algunas palabras admiten ambos, el significado puede cambiar",
-    "rulesPlural": "Plural: siempre de"
+    "rulesPlural": "Plural: siempre de",
+    "showHistoryLabel": "Mostrar historial",
+    "showRulesLabel": "Mostrar reglas"
   },
   "languages": {
     "en": "Inglés",

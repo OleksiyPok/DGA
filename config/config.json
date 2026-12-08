@@ -1,8 +1,10 @@
 {
-  "uiLang": "en",
+  "uiLang": "nl",
   "thema": "theme-warmorange-normal",
   "onlineLookup": "on",
   "historySize": 10,
+  "showHistory": true,
+  "showRules": true,
   "developerMode": false,
   "mobile": {}
 }

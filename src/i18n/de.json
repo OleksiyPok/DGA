@@ -62,7 +62,9 @@
     "rulesEndE": "Wörter auf -e: meist de",
     "rulesBeings": "Personen und Tiere nach ihrem Geschlecht",
     "rulesBoth": "Manche Wörter haben beide, die Bedeutung kann wechseln",
-    "rulesPlural": "Plural: immer de"
+    "rulesPlural": "Plural: immer de",
+    "showHistoryLabel": "Verlauf anzeigen",
+    "showRulesLabel": "Regeln anzeigen"
   },
   "languages": {
     "en": "Englisch",

@@ -48,11 +48,20 @@ export function createUI({ bus, store, config, langLoader, utils }) {
     select.value = Array.from(select.options).some((o) => o.value === v) ? v : fallback;
   };
 
+  // Hides / shows the history and the rules (settings "show")
+  function applyVisibility(s) {
+    elements.historyBlock?.classList.toggle("setting-off", s.showHistory === false);
+    elements.rulesBlock?.classList.toggle("setting-off", s.showRules === false);
+  }
+
   // The settings go to the page (when the app starts, and after "Reset defaults")
   function applySettingsToUI(s, { raw = {} } = {}) {
-    setSelect(elements.uiLangSelect, s.uiLang, "en");
+    setSelect(elements.uiLangSelect, s.uiLang, "nl");
     setSelect(elements.onlineSelect, s.onlineLookup, "on");
     setSelect(elements.historySelect, s.historySize, "10");
+    if (elements.showHistoryCheck) elements.showHistoryCheck.checked = s.showHistory !== false;
+    if (elements.showRulesCheck) elements.showRulesCheck.checked = s.showRules !== false;
+    applyVisibility(s);
     theme.applyThemeFromSettings({ thema: raw.thema ?? s.thema });
     updateUILabels(elements.uiLangSelect?.value || s.uiLang || store.getDefaultActive().uiLang);
   }
@@ -67,6 +76,8 @@ export function createUI({ bus, store, config, langLoader, utils }) {
       uiLang: config.UI_LANGS.includes(elements.uiLangSelect?.value) ? pick(elements.uiLangSelect, "uiLang") : current.uiLang || defaults.uiLang,
       onlineLookup: pick(elements.onlineSelect, "onlineLookup"),
       historySize: parseInt(pick(elements.historySelect, "historySize"), 10),
+      showHistory: elements.showHistoryCheck ? elements.showHistoryCheck.checked : current.showHistory !== false,
+      showRules: elements.showRulesCheck ? elements.showRulesCheck.checked : current.showRules !== false,
       thema: theme.getThemaFromSelects() || current.thema || defaults.thema,
     };
   }
@@ -131,7 +142,7 @@ export function createUI({ bus, store, config, langLoader, utils }) {
       theme.nextThemaMode();
       onThemaChange();
     });
-    [E.onlineSelect, E.historySelect].forEach((sel) => sel?.addEventListener("change", () => bus.emit(EventTypes.SETTINGS_APPLY_TO_UI, { saveFromUI: true })));
+    [E.onlineSelect, E.historySelect, E.showHistoryCheck, E.showRulesCheck].forEach((sel) => sel?.addEventListener("change", () => bus.emit(EventTypes.SETTINGS_APPLY_TO_UI, { saveFromUI: true })));
   }
 
   function init() {
@@ -146,6 +157,7 @@ export function createUI({ bus, store, config, langLoader, utils }) {
     showAlert,
     clearWord: lookup.clear,
     applySettingsToUI,
+    applyVisibility,
     readSettingsFromUI,
     setDeveloperVisibility,
     isAppHelpModalOpen: help.isAppHelpModalOpen,

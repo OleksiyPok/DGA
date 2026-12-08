@@ -9,12 +9,13 @@
 .section-block {
   display: flex;
   flex-direction: column;
-  gap: var(--block-gap);
+  gap: var(--inner-gap);
   width: 100%;
-  padding: 8px 12px;
+  padding: 10px;
   background: var(--surface-color);
   border: 2px solid var(--border-color);
-  border-radius: 8px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px var(--shadow-light);
 }
 
 /* The answer: a strict card: "article word", under it the rule. de / het differ by the colour of the left edge and of the article */
@@ -23,10 +24,11 @@
   flex-direction: column;
   gap: 2px;
   width: 100%;
-  padding: 8px 12px;
+  padding: 10px;
   background: var(--surface-color);
   border: 2px solid var(--border-color);
-  border-radius: 8px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px var(--shadow-light);
   direction: ltr;
   text-align: left;
 }
@@ -236,4 +238,22 @@
   font-weight: 600;
   direction: ltr;
   overflow-wrap: anywhere;
+}
+
+/* History / rules switched off in the settings */
+.setting-off {
+  display: none !important;
+}
+.lookup-settings-wrapper .option-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+.option-checkbox {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  cursor: pointer;
 }

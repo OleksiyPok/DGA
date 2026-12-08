@@ -62,7 +62,9 @@
     "rulesEndE": "Слова на -e: зазвичай de",
     "rulesBeings": "Люди й тварини — за статтю",
     "rulesBoth": "У деяких слів обидва артиклі, значення може змінюватися",
-    "rulesPlural": "Множина: завжди de"
+    "rulesPlural": "Множина: завжди de",
+    "showHistoryLabel": "Показувати історію",
+    "showRulesLabel": "Показувати правила"
   },
   "languages": {
     "en": "Англійська",

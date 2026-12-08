@@ -62,7 +62,9 @@
     "rulesEndE": "Slova na -e: obvykle de",
     "rulesBeings": "Osoby a zvířata podle pohlaví",
     "rulesBoth": "Některá slova mají oba, význam se může měnit",
-    "rulesPlural": "Množné číslo: vždy de"
+    "rulesPlural": "Množné číslo: vždy de",
+    "showHistoryLabel": "Zobrazit historii",
+    "showRulesLabel": "Zobrazit pravidla"
   },
   "languages": {
     "en": "Angličtina",
