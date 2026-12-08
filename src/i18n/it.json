@@ -44,8 +44,7 @@
     "reasonSuffix": "Terminazione {suffix}: di solito {article}.",
     "reasonPrefix": "Inizio {suffix}: di solito het.",
     "reasonDefault": "Nessuna regola trovata: la maggior parte dei sostantivi olandesi è de.",
-    "aboutDescription": "Un’app compatta di una sola pagina che mostra quale articolo ha un sostantivo olandese: de o het.",
-    "reasonWoordenlijst": "Trovato su Woordenlijst.org."
+    "aboutDescription": "Un’app compatta di una sola pagina che mostra quale articolo ha un sostantivo olandese: de o het."
   },
   "languages": {
     "en": "Inglese",

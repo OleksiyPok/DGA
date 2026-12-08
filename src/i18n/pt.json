@@ -44,8 +44,7 @@
     "reasonSuffix": "Terminação {suffix}: normalmente {article}.",
     "reasonPrefix": "Início {suffix}: normalmente het.",
     "reasonDefault": "Nenhuma regra encontrada: a maioria dos substantivos neerlandeses é de.",
-    "aboutDescription": "Uma aplicação compacta de uma só página que mostra que artigo leva um substantivo neerlandês: de ou het.",
-    "reasonWoordenlijst": "Encontrado no Woordenlijst.org."
+    "aboutDescription": "Uma aplicação compacta de uma só página que mostra que artigo leva um substantivo neerlandês: de ou het."
   },
   "languages": {
     "en": "Inglês",

@@ -44,8 +44,7 @@
     "reasonSuffix": "Koncovka {suffix}: obvykle {article}.",
     "reasonPrefix": "Začátek {suffix}: obvykle het.",
     "reasonDefault": "Pravidlo nenalezeno: většina nizozemských podstatných jmen je de.",
-    "aboutDescription": "Kompaktní jednostránková aplikace, která ukáže, jaký člen má nizozemské podstatné jméno: de, nebo het.",
-    "reasonWoordenlijst": "Nalezeno na Woordenlijst.org."
+    "aboutDescription": "Kompaktní jednostránková aplikace, která ukáže, jaký člen má nizozemské podstatné jméno: de, nebo het."
   },
   "languages": {
     "en": "Angličtina",

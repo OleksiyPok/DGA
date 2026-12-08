@@ -44,8 +44,7 @@
     "reasonSuffix": "Son ek {suffix}: genellikle {article}.",
     "reasonPrefix": "Başlangıç {suffix}: genellikle het.",
     "reasonDefault": "Kural bulunamadı: Felemenkçe isimlerin çoğu de alır.",
-    "aboutDescription": "Bir Felemenkçe ismin hangi artikeli aldığını gösteren kompakt, tek sayfalık uygulama: de mi het mi.",
-    "reasonWoordenlijst": "Woordenlijst.org’da bulundu."
+    "aboutDescription": "Bir Felemenkçe ismin hangi artikeli aldığını gösteren kompakt, tek sayfalık uygulama: de mi het mi."
   },
   "languages": {
     "en": "İngilizce",

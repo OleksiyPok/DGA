@@ -44,8 +44,7 @@
     "reasonSuffix": "Endung {suffix}: meistens {article}.",
     "reasonPrefix": "Anfang {suffix}: meistens het.",
     "reasonDefault": "Keine Regel gefunden: Die meisten niederländischen Substantive sind de.",
-    "aboutDescription": "Eine kompakte Ein-Seiten-App, die zeigt, welchen Artikel ein niederländisches Substantiv hat: de oder het.",
-    "reasonWoordenlijst": "Auf Woordenlijst.org gefunden."
+    "aboutDescription": "Eine kompakte Ein-Seiten-App, die zeigt, welchen Artikel ein niederländisches Substantiv hat: de oder het."
   },
   "languages": {
     "en": "Englisch",

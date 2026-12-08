@@ -44,8 +44,7 @@
     "reasonSuffix": "Terminaison {suffix} : généralement {article}.",
     "reasonPrefix": "Début {suffix} : généralement het.",
     "reasonDefault": "Aucune règle trouvée : la plupart des noms néerlandais sont de.",
-    "aboutDescription": "Une application compacte d’une seule page qui indique quel article prend un nom néerlandais : de ou het.",
-    "reasonWoordenlijst": "Trouvé sur Woordenlijst.org."
+    "aboutDescription": "Une application compacte d’une seule page qui indique quel article prend un nom néerlandais : de ou het."
   },
   "languages": {
     "en": "Anglais",

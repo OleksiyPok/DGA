@@ -44,8 +44,7 @@
     "reasonSuffix": "Ending {suffix}: usually {article}.",
     "reasonPrefix": "Beginning {suffix}: usually het.",
     "reasonDefault": "No rule found: most Dutch nouns are de.",
-    "aboutDescription": "A compact, one-page application that tells you which article a Dutch noun takes: de or het.",
-    "reasonWoordenlijst": "Found on Woordenlijst.org."
+    "aboutDescription": "A compact, one-page application that tells you which article a Dutch noun takes: de or het."
   },
   "languages": {
     "en": "English",

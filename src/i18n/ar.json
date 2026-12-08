@@ -44,8 +44,7 @@
     "reasonSuffix": "النهاية {suffix}: غالبًا {article}.",
     "reasonPrefix": "البداية {suffix}: غالبًا het.",
     "reasonDefault": "لم يتم العثور على قاعدة: معظم الأسماء الهولندية تأخذ de.",
-    "aboutDescription": "تطبيق مدمج من صفحة واحدة يوضح أداة التعريف التي يأخذها الاسم الهولندي: de أم het.",
-    "reasonWoordenlijst": "وُجدت في Woordenlijst.org."
+    "aboutDescription": "تطبيق مدمج من صفحة واحدة يوضح أداة التعريف التي يأخذها الاسم الهولندي: de أم het."
   },
   "languages": {
     "en": "الإنجليزية",

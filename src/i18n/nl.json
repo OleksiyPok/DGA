@@ -44,8 +44,7 @@
     "reasonSuffix": "Uitgang {suffix}: meestal {article}.",
     "reasonPrefix": "Begin {suffix}: meestal het.",
     "reasonDefault": "Geen regel gevonden: de meeste Nederlandse zelfstandige naamwoorden zijn de.",
-    "aboutDescription": "Een compacte app van één pagina die laat zien welk lidwoord een Nederlands zelfstandig naamwoord heeft: de of het.",
-    "reasonWoordenlijst": "Gevonden op Woordenlijst.org."
+    "aboutDescription": "Een compacte app van één pagina die laat zien welk lidwoord een Nederlands zelfstandig naamwoord heeft: de of het."
   },
   "languages": {
     "en": "Engels",

@@ -13,7 +13,7 @@ export function createUiLookup(ctx) {
       case "dictionary":
         return r.article === "both" ? t("reasonBoth") : t("reasonDictionary");
       case "woordenlijst":
-        return t("reasonWoordenlijst");
+        return ""; // the answer of Woordenlijst.org needs no explanation
       case "diminutive":
         return utils.fillTemplate(t("reasonDiminutive"), { suffix: "-" + d.suffix });
       case "compound":

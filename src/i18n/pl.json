@@ -44,8 +44,7 @@
     "reasonSuffix": "Końcówka {suffix}: zwykle {article}.",
     "reasonPrefix": "Początek {suffix}: zwykle het.",
     "reasonDefault": "Nie znaleziono reguły: większość niderlandzkich rzeczowników to de.",
-    "aboutDescription": "Zwarta jednostronicowa aplikacja, która pokazuje, jaki rodzajnik ma niderlandzki rzeczownik: de czy het.",
-    "reasonWoordenlijst": "Znaleziono w Woordenlijst.org."
+    "aboutDescription": "Zwarta jednostronicowa aplikacja, która pokazuje, jaki rodzajnik ma niderlandzki rzeczownik: de czy het."
   },
   "languages": {
     "en": "Angielski",
