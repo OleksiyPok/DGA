@@ -15,13 +15,13 @@
       <li value="2"><b>Información</b> <span class="help-framed"><svg class="help-ico" aria-hidden="true"><use href="#i-info" /></svg></span>: abre esta ventana. Explica cada elemento numerado de la pantalla; el idioma del texto se elige arriba.</li>
       <li value="3"><b>Ajustes</b> <span class="help-framed"><svg class="help-ico" aria-hidden="true"><use href="#i-gear" /></svg></span>: abre los ajustes: la comprobación en línea, la longitud del historial, el idioma del programa y los colores.</li>
       <li value="4"><b>Modo</b> <svg class="help-ico" aria-hidden="true"><use href="#i-mode-normal" /></svg>: cambia el modo de color de la pantalla. Cada pulsación da el siguiente: Contraste (brillante y nítido, para la luz del día), Normal, Tarde y Noche (suave, para la oscuridad).</li>
-      <li value="5"><b>Campo de la palabra</b>: el lugar para el sustantivo que buscas. Escríbelo en singular, con o sin «de» o «het» delante. Enter inicia la comprobación.</li>
-      <li value="6"><b>Borrar</b> <svg class="help-ico" aria-hidden="true"><use href="#i-clear" /></svg>: vacía el campo y la respuesta.</li>
+      <li value="5"><b>Campo de la palabra</b>: el lugar para el sustantivo que buscas. Escríbelo con o sin «de» o «het» delante; una forma en plural también vale. Enter inicia la comprobación.</li>
+      <li value="6"><b>Micrófono</b> <svg class="help-ico" aria-hidden="true"><use href="#i-mic" /></svg>: di la palabra en neerlandés en lugar de escribirla. La palabra aparece en el campo y se comprueba al instante. Pulsa de nuevo para dejar de escuchar. El botón no aparece si el navegador no tiene reconocimiento de voz.</li>
       <li value="7"><b>Comprobar</b>: inicia la comprobación, igual que Enter.</li>
-      <li value="8"><b>Artículo</b>: de o het. El marco también lo muestra: línea continua para de, línea discontinua para het. Si la palabra admite ambos, se muestra «de / het».</li>
-      <li value="9"><b>Bloque de respuesta</b>: la palabra, el motivo de la respuesta y su seguridad (véase «Cómo leer la respuesta»).</li>
-      <li value="10"><b>Palabras recientes</b>: las palabras comprobadas hace poco, con sus artículos. Pulsa una palabra para comprobarla de nuevo.</li>
-      <li value="11"><b>Borrar historial</b> <svg class="help-ico" aria-hidden="true"><use href="#i-clear" /></svg>: elimina todas las palabras recientes.</li>
+      <li value="8"><b>Bloque de respuesta</b>: la palabra con su artículo, el motivo de la respuesta y su seguridad (véase «Cómo leer la respuesta»). El bloque nunca cambia de color; solo cambia el artículo.</li>
+      <li value="9"><b>Palabras recientes</b>: las palabras comprobadas hace poco, con sus artículos. Pulsa una palabra para comprobarla de nuevo.</li>
+      <li value="10"><b>Borrar historial</b> <svg class="help-ico" aria-hidden="true"><use href="#i-clear" /></svg>: elimina todas las palabras recientes.</li>
+      <li value="11"><b>Reglas</b>: un recordatorio plegable con las reglas principales de de y het. Pulsa su título para abrirlo o cerrarlo.</li>
     </ol>
   </section>
 
@@ -32,12 +32,13 @@
       <figcaption>Las partes de una respuesta</figcaption>
     </figure>
     <ol class="help-legend">
-      <li value="1"><b>Artículo</b>: de o het. Para una palabra que admite ambos, «de / het».</li>
-      <li value="2"><b>Palabra</b>: la palabra comprobada, en minúsculas y sin «de» ni «het» delante.</li>
+      <li value="1"><b>Artículo</b>: de o het, cada uno con su color. Si la palabra admite ambos, se muestran dos líneas: una con de y otra con het.</li>
+      <li value="2"><b>Palabra</b>: la palabra comprobada, del mismo tamaño que el artículo, en minúsculas y sin «de» ni «het» delante.</li>
       <li value="3"><b>Motivo</b>: cómo se encontró la respuesta. «La palabra está en el diccionario de la aplicación»: tomado del pequeño diccionario incluido en el programa. «Diminutivo», «Palabra compuesta», «Terminación…», «Comienzo…»: deducido con una regla según la forma de la palabra. «No se encontró ninguna regla»: una suposición, porque la mayoría de los sustantivos neerlandeses son de.</li>
       <li value="4"><b>Nota</b>: para una palabra con ambos artículos, el significado de cada uno (por ejemplo, de bal es una pelota, het bal es un baile).</li>
       <li value="5"><b>Seguridad</b>: Seguro (verde) es una respuesta de un diccionario, Probable (naranja) viene de una regla, Suposición (rojo) es el último recurso. Mientras se espera la respuesta de Woordenlijst.org, al lado aparece «Comprobando en línea…» y la primera respuesta aún puede cambiar.</li>
     </ol>
+    <p class="help-note">Si introduces un plural («huizen»), la respuesta se da para el singular («het huis») y el motivo indica que el plural siempre lleva de.</p>
   </section>
 
   <section class="help-section" id="help-settings">
@@ -50,10 +51,12 @@
     <ol class="help-legend">
       <li value="1"><b>Comprobación en línea</b>: «Sí» consulta Woordenlijst.org por cada palabra (hace falta conexión a internet). «No» usa solo el diccionario y las reglas del programa, por lo que las respuestas son menos seguras.</li>
       <li value="2"><b>Longitud del historial</b>: cuántas palabras recientes se guardan: 5, 10, 20 o 30.</li>
-      <li value="3"><b>Interfaz</b>: el idioma del programa: botones, indicaciones y mensajes. No cambia las palabras neerlandesas.</li>
-      <li value="4"><b>Tema</b>: la paleta de colores del programa. Elige la que te resulte agradable.</li>
-      <li value="5"><b>Modo</b>: Contraste, Normal, Tarde o Noche. Funciona junto con el botón de modo de la pantalla principal: cámbialo en un sitio y el otro lo sigue.</li>
-      <li value="6"><b>Restablecer</b> <svg class="help-ico" aria-hidden="true"><use href="#i-reset" /></svg>: devuelve todos los ajustes a sus valores originales.</li>
+      <li value="3"><b>Mostrar historial</b>: muestra u oculta el bloque de palabras recientes bajo la respuesta.</li>
+      <li value="4"><b>Mostrar reglas</b>: muestra u oculta el bloque con el recordatorio de las reglas.</li>
+      <li value="5"><b>Interfaz</b>: el idioma del programa: botones, indicaciones y mensajes. No cambia las palabras neerlandesas.</li>
+      <li value="6"><b>Tema</b>: la paleta de colores del programa. Elige la que te resulte agradable.</li>
+      <li value="7"><b>Modo</b>: Contraste, Normal, Tarde o Noche. Funciona junto con el botón de modo de la pantalla principal: cámbialo en un sitio y el otro lo sigue.</li>
+      <li value="8"><b>Restablecer</b> <svg class="help-ico" aria-hidden="true"><use href="#i-reset" /></svg>: devuelve todos los ajustes a sus valores originales.</li>
     </ol>
   </section>
 
