@@ -26,22 +26,12 @@
   padding: 8px 12px;
   background: var(--surface-color);
   border: 2px solid var(--border-color);
-  border-inline-start-width: 6px;
   border-radius: 8px;
   direction: ltr;
   text-align: left;
 }
 .result-block[hidden] {
   display: none;
-}
-.result-block[data-article="de"] {
-  border-inline-start-color: var(--primary);
-}
-.result-block[data-article="het"] {
-  border-inline-start-color: var(--warning);
-}
-.result-block[data-article="both"] {
-  border-inline-start-color: var(--success);
 }
 .result-main {
   display: flex;
@@ -192,4 +182,66 @@
   width: 100%;
   max-width: none;
   text-align: left;
+}
+
+/* Reminder of the rules: a block that folds and unfolds */
+.rules-block {
+  display: block;
+}
+.rules-title {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--text-muted);
+  list-style: none;
+}
+.rules-title::-webkit-details-marker {
+  display: none;
+}
+.rules-title::before {
+  content: "▸";
+  display: inline-block;
+  width: 1.2em;
+  transition: transform 0.15s ease;
+}
+.rules-block[open] > .rules-title::before {
+  transform: rotate(90deg);
+}
+[dir="rtl"] .rules-title::before {
+  content: "◂";
+}
+[dir="rtl"] .rules-block[open] > .rules-title::before {
+  transform: rotate(-90deg);
+}
+.rules-group {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-top: 8px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+.rule-tag {
+  flex: none;
+  min-width: 2.6em;
+  font-weight: 800;
+}
+.rule-tag[data-article="de"] {
+  color: var(--primary);
+}
+.rule-tag[data-article="het"] {
+  color: var(--warning);
+}
+.rules-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  min-width: 0;
+}
+.rules-list li + li {
+  margin-top: 3px;
+}
+.rule-ex {
+  font-weight: 600;
+  direction: ltr;
+  overflow-wrap: anywhere;
 }

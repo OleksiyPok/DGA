@@ -5,7 +5,7 @@ const split = (s) => s.trim().split(/\s+/);
 
 // Nouns with "de"
 export const DE_WORDS = split(`
-man vrouw jongen school tafel stoel deur auto fiets straat stad tijd dag week maand nacht avond ochtend morgen middag
+datum petroleum man vrouw jongen school tafel stoel deur auto fiets straat stad tijd dag week maand nacht avond ochtend morgen middag
 kat hond vogel vis boom bloem tuin kamer keuken kerk winkel markt vriend vriendin familie moeder vader zus broer
 dochter zoon oma opa tante oom leraar docent dokter student les vraag antwoord reden manier kans keuze taal naam stem
 hand voet arm neus mond tand rug borst buik hals huid ziel wereld aarde zon maan ster lucht zee rivier berg weg brug
@@ -83,7 +83,6 @@ export const SUFFIX_RULES = [
   ["tuur", "de", "high", 6],
   ["ling", "de", "high", 6],
   ["nis", "de", "medium", 6],
-  ["schap", "de", "medium", 7],
   ["ij", "de", "medium", 5],
   ["erij", "de", "high", 6],
   ["eur", "de", "medium", 6],
@@ -92,11 +91,15 @@ export const SUFFIX_RULES = [
   ["ist", "de", "medium", 5],
   ["age", "de", "medium", 6],
   ["ade", "de", "medium", 6],
+  ["logie", "de", "high", 7],
+  ["sis", "de", "medium", 5],
   ["ie", "de", "medium", 5],
   ["e", "de", "low", 4],
   // "het"
   ["ment", "het", "high", 6],
   ["isme", "het", "high", 6],
+  ["asme", "het", "high", 6],
+  ["gram", "het", "medium", 6],
   ["sel", "het", "medium", 6],
   ["ium", "het", "high", 5],
   ["eum", "het", "high", 5],
