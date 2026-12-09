@@ -29,7 +29,7 @@
   text-align: left;
 }
 .settings-app-content .option-group select {
-  width: 90px;
+  width: clamp(64px, 24%, 90px);
 }
 
 .reset-settings-group {
