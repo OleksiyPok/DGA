@@ -34,7 +34,9 @@ export function createLookup({ bus, store, articles, woordenlijst }) {
     bus.emit(EventTypes.HISTORY_CHANGED, { items: history.slice() });
   }
 
+  // Only the words that are known go to the history: not a bare guess (a misspelled or unknown word), and not a word that was not found
   function remember(result) {
+    if (!result || result.confidence === "low") return;
     history = [{ word: result.word, article: result.article }, ...history.filter((i) => i.word !== result.word)];
     emitHistory();
   }
