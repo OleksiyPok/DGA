@@ -43,10 +43,40 @@ export function createUiLookup(ctx) {
     line.className = "result-line result-placeholder";
     line.textContent = "de / het";
     E.resultLines.replaceChildren(line);
+    E.resultSuggestions.replaceChildren();
     E.resultReason.textContent = "";
     E.resultHint.textContent = "";
     E.resultConfidence.textContent = "";
     E.resultStatus.textContent = "";
+  }
+
+  // The word is not on Woordenlijst.org: no article, only the close spellings that were found there
+  function renderNotFound({ notFound, suggestions }) {
+    E.resultBlock.dataset.article = "none";
+    const line = document.createElement("div");
+    line.className = "result-line";
+    line.textContent = notFound;
+    E.resultLines.replaceChildren(line);
+    E.resultReason.textContent = utils.fillTemplate(t("notFoundWord"), { word: notFound });
+    E.resultConfidence.textContent = "";
+    E.resultStatus.textContent = "";
+    const { state, items, failed } = suggestions;
+    if (state === "searching") E.resultHint.textContent = t("suggestSearching");
+    else if (items.length) E.resultHint.textContent = t("suggestFound");
+    else E.resultHint.textContent = failed ? t("statusOffline") : t("suggestNone");
+    E.resultSuggestions.replaceChildren(
+      ...items.map((item) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "history-item suggest-item";
+        btn.dataset.word = item.word;
+        const art = document.createElement("span");
+        art.className = "history-article";
+        art.textContent = item.article === "both" ? "de/het" : item.article;
+        btn.append(art, " ", item.word);
+        return btn;
+      }),
+    );
   }
 
   function render() {
@@ -54,6 +84,8 @@ export function createUiLookup(ctx) {
     if (!answer) return showEmpty();
     E.resultBlock.hidden = false;
     delete E.resultBlock.dataset.empty;
+    E.resultSuggestions.replaceChildren();
+    if (answer.notFound) return renderNotFound(answer);
     if (!answer.result) {
       E.resultBlock.dataset.article = "none";
       E.resultLines.replaceChildren();
@@ -83,7 +115,7 @@ export function createUiLookup(ctx) {
     E.resultHint.textContent = r.detail?.hint || "";
     E.resultConfidence.textContent = t("confidence" + r.confidence[0].toUpperCase() + r.confidence.slice(1));
     E.resultConfidence.dataset.level = r.confidence;
-    E.resultStatus.textContent = answer.pending ? t("statusChecking") : "";
+    E.resultStatus.textContent = answer.pending ? t("statusChecking") : answer.online === "missing" ? t("statusNotFound") : answer.online === "offline" ? t("statusOffline") : "";
   }
 
   function renderHistory(items) {
@@ -132,6 +164,12 @@ export function createUiLookup(ctx) {
       submit();
     });
     E.historyClearBtn?.addEventListener("click", () => bus.emit(EventTypes.HISTORY_CLEAR));
+    E.resultSuggestions?.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-word]");
+      if (!btn) return;
+      E.wordInput.value = btn.dataset.word;
+      submit();
+    });
     E.historyList?.addEventListener("click", (e) => {
       const btn = e.target.closest("[data-word]");
       if (!btn) return;

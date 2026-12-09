@@ -24,7 +24,7 @@ export const EventTypes = Object.freeze({
 
   // A word is sent to be checked: { word }
   WORD_SUBMIT: "word:submit",
-  // The answer: { result, pending } (pending = the online check is still running)
+  // The answer: { result, pending, online } (pending = the online check is still running; online = "found" | "missing" (the site has no such noun) | "offline"); notFound = the word that the site does not know, suggestions = { state: "searching" | "done", items, failed }
   WORD_RESULT: "word:result",
   // The answer is cleared (the input was emptied)
   WORD_CLEAR: "word:clear",

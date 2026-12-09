@@ -71,7 +71,7 @@ function parseForm(doc, wanted) {
 }
 
 export function createWoordenlijst() {
-  // Resolves with { article } or null (not found, no network); never rejects
+  // Resolves with { article }, { missing: true } (the site answered: no such noun) or null (no network); never rejects
   async function lookup(word, { signal } = {}) {
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), LOOKUP_TIMEOUT_MS);
@@ -80,7 +80,7 @@ export function createWoordenlijst() {
       const url = `${LOOKUP_URL}?${new URLSearchParams({ database: "gig_pro_wrdlst", wordform: word, paradigm: "false", diminutive: "false" })}`;
       const res = await fetch(url, { signal: controller.signal });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      return parseAnswer(await res.text(), word);
+      return parseAnswer(await res.text(), word) || { missing: true };
     } catch (err) {
       console.warn("Woordenlijst.org is not available:", err?.message || err);
       return null;

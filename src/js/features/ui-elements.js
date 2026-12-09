@@ -29,6 +29,7 @@ export const SELECTORS = {
   resultLines: "#resultLines",
   resultReason: "#resultReason",
   resultHint: "#resultHint",
+  resultSuggestions: "#resultSuggestions",
   resultConfidence: "#resultConfidence",
   resultStatus: "#resultStatus",
   historyBlock: "#historyBlock",

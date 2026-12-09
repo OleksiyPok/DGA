@@ -78,6 +78,14 @@
   color: var(--text-muted);
   font-size: 12px;
 }
+.suggest-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.suggest-list:empty {
+  display: none;
+}
 .result-reason:empty,
 .result-hint:empty,
 .result-meta:empty,

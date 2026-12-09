@@ -2,6 +2,10 @@
 // Listens to WORD_SUBMIT, answers with WORD_RESULT; keeps the history of the checked words.
 import { HISTORY_KEY } from "../core/config.js";
 import { EventTypes } from "../core/event-types.js";
+import { spellingVariants } from "./suggest.js";
+
+const SUGGEST_PARALLEL = 6;
+const SUGGEST_SHOWN = 5;
 
 export function createLookup({ bus, store, articles, woordenlijst }) {
   let history = [];
@@ -35,6 +39,34 @@ export function createLookup({ bus, store, articles, woordenlijst }) {
     emitHistory();
   }
 
+  // The nouns that are written close to the word: from the dictionary of the program or confirmed by Woordenlijst.org
+  async function suggest(word, id) {
+    const candidates = spellingVariants(word);
+    const found = new Map();
+    const queue = [];
+    for (const [order, variant] of candidates.entries()) {
+      const local = articles.lookup(variant);
+      if (local?.source === "dictionary") found.set(local.word, { word: local.word, article: local.article, order });
+      else queue.push({ variant, order });
+    }
+    let next = 0;
+    let failed = 0;
+    const worker = async () => {
+      while (next < queue.length && id === requestId) {
+        const { variant, order } = queue[next++];
+        const reply = await woordenlijst.lookup(variant);
+        if (!reply) failed++;
+        else if (!reply.missing && reply.article) {
+          const name = reply.form ? reply.lemma : variant;
+          if (!found.has(name)) found.set(name, { word: name, article: reply.article, order });
+        }
+      }
+    };
+    await Promise.all(Array.from({ length: SUGGEST_PARALLEL }, worker));
+    const items = [...found.values()].sort((a, b) => a.order - b.order).slice(0, SUGGEST_SHOWN);
+    return { items, failed: queue.length > 0 && failed === queue.length };
+  }
+
   async function check(input) {
     const id = ++requestId;
     const offline = articles.lookup(input);
@@ -46,8 +78,18 @@ export function createLookup({ bus, store, articles, woordenlijst }) {
     bus.emit(EventTypes.WORD_RESULT, { result: offline, pending: useOnline });
     if (!useOnline) return remember(offline);
 
-    let online = await woordenlijst.lookup(offline.word);
+    const reply = await woordenlijst.lookup(offline.word);
     if (id !== requestId) return; // a newer word has been sent
+    const state = reply?.missing ? "missing" : reply ? "found" : "offline";
+    // The site has no such noun and the program only guesses: no article is given, the close spellings are looked for
+    if (state === "missing" && offline.confidence !== "high") {
+      bus.emit(EventTypes.WORD_RESULT, { result: null, notFound: offline.word, suggestions: { state: "searching", items: [], failed: false } });
+      const { items, failed } = await suggest(offline.word, id);
+      if (id !== requestId) return;
+      bus.emit(EventTypes.WORD_RESULT, { result: null, notFound: offline.word, suggestions: { state: "done", items, failed } });
+      return;
+    }
+    let online = reply?.missing ? null : reply;
     // Woordenlijst lists rare senses too ("boek" is also "de boek"): a word of the dictionary with one article keeps it
     if (online?.article === "both" && !online.form && offline.source === "dictionary" && offline.article !== "both") online = { article: offline.article, hint: "" };
     if (online?.form) {
@@ -61,7 +103,7 @@ export function createLookup({ bus, store, articles, woordenlijst }) {
         detail: { plural: offline.word, lemmas: online.lemmas },
         rule: null,
       };
-      bus.emit(EventTypes.WORD_RESULT, { result, pending: false });
+      bus.emit(EventTypes.WORD_RESULT, { result, pending: false, online: state });
       remember(result);
       return;
     }
@@ -76,7 +118,7 @@ export function createLookup({ bus, store, articles, woordenlijst }) {
           rule: ruleBased ? { source: offline.source, detail: offline.detail, article: offline.article } : null,
         }
       : offline;
-    bus.emit(EventTypes.WORD_RESULT, { result, pending: false });
+    bus.emit(EventTypes.WORD_RESULT, { result, pending: false, online: state });
     remember(result);
   }
 
