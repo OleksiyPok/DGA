@@ -25,6 +25,13 @@ export function createApp({ bus, config, langLoader, store, ui, utils, developer
       return;
     }
 
+    // Ctrl + , opens the settings. The physical key (code) is used, so it works in every keyboard layout
+    if (event.code === "Comma" && (event.ctrlKey || event.metaKey) && !event.altKey && !event.shiftKey) {
+      event.preventDefault();
+      if (!anyWindowOpen) bus.emit(EventTypes.UI_SETTINGS_MODAL_OPEN);
+      return;
+    }
+
     if (event.key === "Escape") {
       if (ui.isMenuOpen()) ui.closeMenu();
       else if (ui.isAboutModalOpen()) bus.emit(EventTypes.UI_ABOUT_MODAL_CLOSE);
