@@ -34,15 +34,26 @@ export function createUiLookup(ctx) {
     return ruleText(r);
   }
 
-  function hide() {
-    E.resultBlock.hidden = true;
+  // No word yet: the block stays, with "de / het" in the colour of the placeholder of the input
+  function showEmpty() {
+    E.resultBlock.hidden = false;
     E.resultBlock.dataset.article = "none";
+    E.resultBlock.dataset.empty = "true";
+    const line = document.createElement("div");
+    line.className = "result-line result-placeholder";
+    line.textContent = "de / het";
+    E.resultLines.replaceChildren(line);
+    E.resultReason.textContent = "";
+    E.resultHint.textContent = "";
+    E.resultConfidence.textContent = "";
+    E.resultStatus.textContent = "";
   }
 
   function render() {
     const answer = view.result;
-    if (!answer) return hide();
+    if (!answer) return showEmpty();
     E.resultBlock.hidden = false;
+    delete E.resultBlock.dataset.empty;
     if (!answer.result) {
       E.resultBlock.dataset.article = "none";
       E.resultLines.replaceChildren();

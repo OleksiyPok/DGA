@@ -35,6 +35,12 @@
 .result-block[hidden] {
   display: none;
 }
+.result-block[data-empty="true"] {
+  box-shadow: none;
+}
+.result-placeholder {
+  color: var(--text-placeholder);
+}
 .result-main {
   display: flex;
   flex-direction: column;
@@ -138,9 +144,6 @@
   padding: 4px 10px;
   font-weight: 600;
   border-radius: 14px;
-}
-.history-item[data-article="het"] {
-  border-style: dashed;
 }
 .history-article {
   font-size: 0.8em;
