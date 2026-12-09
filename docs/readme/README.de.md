@@ -16,11 +16,12 @@ Gib ein Substantiv ein und lies den Artikel.
 - Die Antwort kommt von Woordenlijst.org (Woordenlijst Nederlandse Taal, © Nederlandse Taalunie). Ohne Internet nutzt das Programm sein eigenes Wörterbuch und Regeln (Verkleinerungsformen, Zusammensetzungen, Endungen).
 - Sagt, wie sicher die Antwort ist (sicher, wahrscheinlich oder Vermutung) und warum.
 - Merkt sich die letzten Wörter; tippe auf eins, um es erneut zu prüfen.
+- Spracheingabe des Wortes und eine ausklappbare Erinnerung an die wichtigsten Regeln für de und het.
 - Läuft auf Handys und Computern, in 13 Oberflächensprachen, mit 10 Farbthemen in vier Modi.
 
 ## Einstellungen
 
-In den Einstellungen schaltest du die Online-Prüfung ein oder aus und wählst die Länge des Verlaufs, die Oberflächensprache, das Thema und den Modus. Alles lässt sich auf die Standardwerte zurücksetzen.
+In den Einstellungen schaltest du die Online-Prüfung ein oder aus, wählst die Länge des Verlaufs, zeigst oder verbirgst Verlauf und Regeln und wählst die Oberflächensprache, das Thema und den Modus. Alles lässt sich auf die Standardwerte zurücksetzen.
 
 <img src="img/settings.png" alt="Einstellungen" width="360">
 

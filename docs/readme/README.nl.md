@@ -16,11 +16,12 @@ Typ een zelfstandig naamwoord en lees het lidwoord.
 - Het antwoord komt van Woordenlijst.org (Woordenlijst Nederlandse Taal, © Nederlandse Taalunie). Zonder internet gebruikt het programma zijn eigen woordenboek en regels (verkleinwoorden, samenstellingen, uitgangen).
 - Geeft aan hoe zeker het antwoord is (zeker, waarschijnlijk of een gok) en waarom.
 - Onthoudt de recente woorden; tik op een woord om het opnieuw te controleren.
+- Spraakinvoer van het woord en een uitklapbare herinnering aan de belangrijkste regels voor de en het.
 - Werkt op telefoons en computers, in 13 interfacetalen, met 10 kleurenthema’s in vier modi.
 
 ## Instellingen
 
-In de instellingen zet je de online controle aan of uit en kies je de lengte van de geschiedenis, de interfacetaal, het thema en de modus. Alles kan worden teruggezet naar de standaardwaarden.
+In de instellingen zet je de online controle aan of uit, kies je de lengte van de geschiedenis, toon of verberg je de geschiedenis en de regels en kies je de interfacetaal, het thema en de modus. Alles kan worden teruggezet naar de standaardwaarden.
 
 <img src="img/settings.png" alt="Instellingen" width="360">
 

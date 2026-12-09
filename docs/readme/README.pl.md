@@ -16,11 +16,12 @@ Wpisz rzeczownik i odczytaj rodzajnik.
 - Odpowiedź pochodzi z Woordenlijst.org (Woordenlijst Nederlandse Taal, © Nederlandse Taalunie). Bez internetu program używa własnego słownika i reguł (zdrobnienia, wyrazy złożone, końcówki).
 - Mówi, jak pewna jest odpowiedź (pewna, prawdopodobna lub przypuszczenie) i dlaczego.
 - Pamięta ostatnie słowa; dotknij słowa, aby sprawdzić je ponownie.
+- Wprowadzanie słowa głosem oraz zwijana przypominajka z głównymi zasadami dla de i het.
 - Działa na telefonach i komputerach, w 13 językach interfejsu, z 10 motywami kolorystycznymi w czterech trybach.
 
 ## Ustawienia
 
-W ustawieniach włączasz lub wyłączasz sprawdzanie online oraz wybierasz długość historii, język interfejsu, motyw i tryb. Wszystko można przywrócić do wartości domyślnych.
+W ustawieniach włączasz lub wyłączasz sprawdzanie online, wybierasz długość historii, pokazujesz lub ukrywasz historię i zasady oraz wybierasz język interfejsu, motyw i tryb. Wszystko można przywrócić do wartości domyślnych.
 
 <img src="img/settings.png" alt="Ustawienia" width="360">
 

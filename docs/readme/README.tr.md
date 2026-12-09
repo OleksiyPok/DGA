@@ -16,11 +16,12 @@ Bir isim yazın ve artikeli okuyun.
 - Cevap Woordenlijst.org’dan gelir (Woordenlijst Nederlandse Taal, © Nederlandse Taalunie). İnternet yoksa program kendi sözlüğünü ve kurallarını kullanır (küçültmeler, birleşik kelimeler, son ekler).
 - Cevabın ne kadar kesin olduğunu (kesin, muhtemel veya tahmin) ve nedenini söyler.
 - Son kelimeleri hatırlar; yeniden kontrol etmek için birine dokunun.
+- Sözcüğün sesle girilmesi ve de ile het için temel kuralların açılır-kapanır hatırlatması.
 - Telefonlarda ve bilgisayarlarda, 13 arayüz dilinde, dört modda 10 renk temasıyla çalışır.
 
 ## Ayarlar
 
-Ayarlarda çevrimiçi kontrolü açıp kapatır, geçmişin uzunluğunu, arayüz dilini, temayı ve modu seçersiniz. Her şey varsayılan değerlere sıfırlanabilir.
+Ayarlarda çevrimiçi denetimi açıp kapatır, geçmişin uzunluğunu seçer, geçmişi ve kuralları gösterir veya gizler, arayüz dilini, temayı ve modu seçersiniz. Her şey varsayılan değerlere sıfırlanabilir.
 
 <img src="img/settings.png" alt="Ayarlar" width="360">
 

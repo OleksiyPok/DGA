@@ -16,11 +16,12 @@ Scrivi un sostantivo e leggi l’articolo.
 - La risposta viene da Woordenlijst.org (Woordenlijst Nederlandse Taal, © Nederlandse Taalunie). Senza internet il programma usa il proprio dizionario e le regole (diminutivi, parole composte, terminazioni).
 - Indica quanto è sicura la risposta (certa, probabile o ipotesi) e perché.
 - Ricorda le parole recenti; tocca una parola per controllarla di nuovo.
+- Inserimento vocale della parola e un promemoria comprimibile con le regole principali per de e het.
 - Funziona su telefoni e computer, in 13 lingue di interfaccia, con 10 temi di colore in quattro modalità.
 
 ## Impostazioni
 
-Nelle impostazioni attivi o disattivi il controllo online e scegli la lunghezza della cronologia, la lingua dell’interfaccia, il tema e la modalità. Tutto può essere riportato ai valori predefiniti.
+Nelle impostazioni attivi o disattivi il controllo online, scegli la lunghezza della cronologia, mostri o nascondi la cronologia e le regole, e scegli la lingua dell’interfaccia, il tema e la modalità. Tutto può essere ripristinato ai valori predefiniti.
 
 <img src="img/settings.png" alt="Impostazioni" width="360">
 

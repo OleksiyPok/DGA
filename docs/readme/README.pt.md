@@ -16,11 +16,12 @@ Digite um substantivo e leia o artigo.
 - A resposta vem do Woordenlijst.org (Woordenlijst Nederlandse Taal, © Nederlandse Taalunie). Sem internet, o programa usa o seu próprio dicionário e regras (diminutivos, palavras compostas, terminações).
 - Indica quão certa é a resposta (certa, provável ou palpite) e porquê.
 - Lembra as palavras recentes; toque numa para a verificar de novo.
+- Entrada de voz da palavra e um lembrete recolhível com as regras principais para de e het.
 - Funciona em telemóveis e computadores, em 13 idiomas de interface, com 10 temas de cores em quatro modos.
 
 ## Definições
 
-Nas definições liga ou desliga a verificação online e escolhe o tamanho do histórico, o idioma da interface, o tema e o modo. Tudo pode ser reposto nos valores predefinidos.
+Nas definições ativa ou desativa a verificação online, escolhe o tamanho do histórico, mostra ou oculta o histórico e as regras, e escolhe o idioma da interface, o tema e o modo. Tudo pode ser reposto nos valores predefinidos.
 
 <img src="img/settings.png" alt="Definições" width="360">
 

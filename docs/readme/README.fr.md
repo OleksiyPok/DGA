@@ -16,11 +16,12 @@ Saisissez un nom et lisez l’article.
 - La réponse vient de Woordenlijst.org (Woordenlijst Nederlandse Taal, © Nederlandse Taalunie). Sans internet, le programme utilise son propre dictionnaire et ses règles (diminutifs, mots composés, terminaisons).
 - Indique le degré de certitude de la réponse (sûr, probable ou estimation) et pourquoi.
 - Retient les mots récents ; appuyez sur l’un d’eux pour le vérifier de nouveau.
+- Saisie vocale du mot et un rappel repliable des principales règles pour de et het.
 - Fonctionne sur téléphones et ordinateurs, en 13 langues d’interface, avec 10 thèmes de couleurs en quatre modes.
 
 ## Réglages
 
-Dans les réglages, vous activez ou désactivez la vérification en ligne et choisissez la taille de l’historique, la langue de l’interface, le thème et le mode. Tout peut être remis aux valeurs par défaut.
+Dans les réglages, vous activez ou désactivez la vérification en ligne, choisissez la longueur de l’historique, affichez ou masquez l’historique et les règles, puis choisissez la langue de l’interface, le thème et le mode. Tout peut être rétabli aux valeurs par défaut.
 
 <img src="img/settings.png" alt="Réglages" width="360">
 
