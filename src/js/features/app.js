@@ -3,6 +3,18 @@ import { APP_VERSION } from "../core/config.js";
 import { EventTypes } from "../core/event-types.js";
 
 export function createApp({ bus, config, langLoader, store, ui, utils, developer, lookup }) {
+  // A key that types a character (not a shortcut, not Enter, Tab, arrows...)
+  const isTypingKey = (e) => e.key.length === 1 && e.key !== " " && !e.ctrlKey && !e.metaKey && (!e.altKey || e.getModifierState("AltGraph"));
+  const isEditable = (el) => !!el && (el.isContentEditable || ["INPUT", "TEXTAREA", "SELECT"].includes(el.tagName));
+
+  // The field is the only one on the page: when it is empty, typing anywhere goes to it
+  function focusEmptyField(event) {
+    const input = ui.elements.wordInput;
+    if (!input || input.value || document.activeElement === input || isEditable(document.activeElement)) return;
+    if (!isTypingKey(event)) return;
+    input.focus({ preventScroll: true });
+  }
+
   // F1 opens the help window (and not the help of the browser); Esc closes the open window
   function handleKeyControls(event) {
     const anyWindowOpen = ui.isAppHelpModalOpen() || ui.isSettingsModalOpen() || ui.isAboutModalOpen();
@@ -22,7 +34,10 @@ export function createApp({ bus, config, langLoader, store, ui, utils, developer
         bus.emit(EventTypes.MIC_ABORT);
         ui.clearWord();
       }
+      return;
     }
+
+    if (!anyWindowOpen && !ui.isMenuOpen()) focusEmptyField(event);
   }
 
   async function init() {
